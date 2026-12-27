@@ -31,7 +31,7 @@ A Data Protection Impact Assessment would be needed before using real case-level
 involves special category data at scale. Key mitigations:
 
 - role-based access
-- processing inside the council's secure environment
+- processing inside the data controller's secure environment
 - pseudonymisation before analysis
 - aggregate-only outputs
 - a defined retention period
@@ -39,7 +39,7 @@ involves special category data at scale. Key mitigations:
 ## Equality and inclusion
 
 - **Ethnicity recording** is monitored as a data quality rule. In the synthetic extract it is the weakest field
-  (91.5% complete), and concentrated in one team. Poor recording would undermine the council's ability to meet its
-  Public Sector Equality Duty (Equality Act 2010, s.149).
+  (91.5% complete), and concentrated in one team. With real data, poor recording would undermine a public body's ability to meet
+  its Public Sector Equality Duty (Equality Act 2010, s.149).
 - The vulnerability index includes **disability** and **rural access** measures, so that the needs of disabled and
   rural older residents are not hidden behind urban deprivation measures.
