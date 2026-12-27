@@ -1,0 +1,19 @@
+area_name,age_group,train_years,test_years,mape_pct
+Cambridge,Aged 65+,2011-2020,2021-2025,1.63
+Cambridge,Aged 85+,2011-2020,2021-2025,5.67
+Cambridge,All ages,2011-2020,2021-2025,2.59
+East Cambridgeshire,Aged 65+,2011-2020,2021-2025,0.72
+East Cambridgeshire,Aged 85+,2011-2020,2021-2025,2.12
+East Cambridgeshire,All ages,2011-2020,2021-2025,3.25
+Fenland,Aged 65+,2011-2020,2021-2025,2.07
+Fenland,Aged 85+,2011-2020,2021-2025,2.72
+Fenland,All ages,2011-2020,2021-2025,1.73
+Huntingdonshire,Aged 65+,2011-2020,2021-2025,2.93
+Huntingdonshire,Aged 85+,2011-2020,2021-2025,2.96
+Huntingdonshire,All ages,2011-2020,2021-2025,3.13
+South Cambridgeshire,Aged 65+,2011-2020,2021-2025,0.4
+South Cambridgeshire,Aged 85+,2011-2020,2021-2025,3.73
+South Cambridgeshire,All ages,2011-2020,2021-2025,2.91
+Cambridgeshire,Aged 65+,2011-2020,2021-2025,1.13
+Cambridgeshire,Aged 85+,2011-2020,2021-2025,2.54
+Cambridgeshire,All ages,2011-2020,2021-2025,1.21

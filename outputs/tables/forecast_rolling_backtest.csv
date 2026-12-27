@@ -1,0 +1,61 @@
+area_name,age_group,horizon,origins,mape_trend,mape_no_change,worst_ape_trend
+Cambridge,Aged 65+,1,10,0.72,1.32,1.49
+Cambridge,Aged 65+,2,9,0.95,2.66,1.81
+Cambridge,Aged 65+,3,8,1.18,4.04,1.97
+Cambridge,Aged 65+,4,7,1.42,5.51,2.12
+Cambridge,Aged 65+,5,6,1.6,6.88,2.25
+Cambridge,Aged 85+,1,10,3.04,1.66,6.71
+Cambridge,Aged 85+,2,9,4.15,2.9,8.03
+Cambridge,Aged 85+,3,8,4.8,3.26,9.35
+Cambridge,Aged 85+,4,7,5.61,3.68,10.33
+Cambridge,Aged 85+,5,6,6.62,4.01,10.92
+Cambridgeshire,Aged 65+,1,10,1.22,1.77,2.1
+Cambridgeshire,Aged 65+,2,9,1.77,3.47,3.18
+Cambridgeshire,Aged 65+,3,8,2.36,5.12,4.57
+Cambridgeshire,Aged 65+,4,7,3.04,6.78,5.61
+Cambridgeshire,Aged 65+,5,6,3.85,8.37,6.97
+Cambridgeshire,Aged 85+,1,10,1.93,1.98,3.29
+Cambridgeshire,Aged 85+,2,9,2.69,3.88,4.19
+Cambridgeshire,Aged 85+,3,8,3.24,5.64,4.82
+Cambridgeshire,Aged 85+,4,7,3.49,7.54,5.37
+Cambridgeshire,Aged 85+,5,6,3.68,9.2,6.56
+East Cambridgeshire,Aged 65+,1,10,1.49,1.96,2.67
+East Cambridgeshire,Aged 65+,2,9,2.08,3.82,3.94
+East Cambridgeshire,Aged 65+,3,8,2.62,5.68,5.71
+East Cambridgeshire,Aged 65+,4,7,3.12,7.52,6.22
+East Cambridgeshire,Aged 65+,5,6,3.81,9.17,8.05
+East Cambridgeshire,Aged 85+,1,10,1.83,2.27,3.51
+East Cambridgeshire,Aged 85+,2,9,2.5,4.45,4.82
+East Cambridgeshire,Aged 85+,3,8,3.22,6.62,6.83
+East Cambridgeshire,Aged 85+,4,7,3.48,9.05,7.78
+East Cambridgeshire,Aged 85+,5,6,3.44,11.33,8.57
+Fenland,Aged 65+,1,10,1.29,1.38,1.77
+Fenland,Aged 65+,2,9,1.87,2.72,2.4
+Fenland,Aged 65+,3,8,2.53,4.0,3.29
+Fenland,Aged 65+,4,7,3.25,5.35,4.28
+Fenland,Aged 65+,5,6,4.1,6.57,5.37
+Fenland,Aged 85+,1,10,1.62,1.74,3.97
+Fenland,Aged 85+,2,9,2.21,3.24,4.98
+Fenland,Aged 85+,3,8,2.89,4.32,6.23
+Fenland,Aged 85+,4,7,3.69,5.63,7.49
+Fenland,Aged 85+,5,6,4.71,6.66,6.95
+Huntingdonshire,Aged 65+,1,10,2.04,1.98,2.98
+Huntingdonshire,Aged 65+,2,9,3.04,3.81,4.43
+Huntingdonshire,Aged 65+,3,8,4.17,5.52,5.93
+Huntingdonshire,Aged 65+,4,7,5.39,7.23,7.81
+Huntingdonshire,Aged 65+,5,6,6.75,8.91,9.74
+Huntingdonshire,Aged 85+,1,10,2.54,2.61,4.32
+Huntingdonshire,Aged 85+,2,9,3.43,5.06,5.47
+Huntingdonshire,Aged 85+,3,8,4.05,7.29,6.38
+Huntingdonshire,Aged 85+,4,7,4.38,9.68,7.28
+Huntingdonshire,Aged 85+,5,6,4.89,11.55,9.37
+South Cambridgeshire,Aged 65+,1,10,1.2,1.93,2.26
+South Cambridgeshire,Aged 65+,2,9,1.69,3.85,3.49
+South Cambridgeshire,Aged 65+,3,8,2.22,5.7,5.01
+South Cambridgeshire,Aged 65+,4,7,2.7,7.53,6.37
+South Cambridgeshire,Aged 65+,5,6,3.21,9.35,7.29
+South Cambridgeshire,Aged 85+,1,10,2.02,2.79,3.86
+South Cambridgeshire,Aged 85+,2,9,2.67,5.46,4.85
+South Cambridgeshire,Aged 85+,3,8,3.33,7.96,5.53
+South Cambridgeshire,Aged 85+,4,7,3.79,10.67,6.53
+South Cambridgeshire,Aged 85+,5,6,3.56,13.26,6.74

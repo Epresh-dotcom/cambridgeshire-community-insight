@@ -1,0 +1,13 @@
+dimension,field,rule,Cambridge Locality Team,East Cambridgeshire Locality Team,Fenland Locality Team,Huntingdonshire Locality Team,South Cambridgeshire Locality Team
+Completeness,nhs_number,NHS number recorded,98.7,98.5,99.0,98.3,98.5
+Completeness,ethnicity,Ethnicity recorded,95.9,93.7,95.6,82.3,94.8
+Completeness,lsoa_code,Home LSOA recorded,97.6,98.1,91.3,98.2,98.5
+Validity,nhs_number,NHS number passes Modulus 11 check,99.1,98.8,99.3,98.7,99.4
+Validity,lsoa_code,LSOA code is a valid Cambridgeshire LSOA,99.5,99.6,99.5,99.6,99.5
+Validity,outcome,Outcome is from the approved list,98.9,99.2,99.0,98.7,98.8
+Validity,date_of_birth,Age at contact between 18 and 110,99.6,99.7,99.5,99.5,99.5
+Validity,contact_date,Contact date not after extract date,99.9,100.0,99.9,99.8,99.6
+Validity,contact_date,Contact date within reporting year,100.0,100.0,100.0,100.0,100.0
+Consistency,team,Team matches district of home LSOA,98.3,98.2,99.2,99.4,99.4
+Timeliness,recorded_date,Recorded within 30 days of contact,94.9,96.7,96.2,96.0,96.0
+Uniqueness,contact_id,No duplicate contact records,98.9,98.6,99.0,98.9,98.7

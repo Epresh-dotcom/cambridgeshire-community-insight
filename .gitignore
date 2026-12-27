@@ -1,0 +1,8 @@
+# Raw downloads are large and re-creatable with `py run_all.py`
+data/raw/
+dist/
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+site/

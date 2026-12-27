@@ -1,0 +1,9 @@
+,IMD score,Older people income deprivation,Bad health %,Disabled %,No car %,66+ living alone %,Aged 65+ %,Geographical barriers
+IMD score,1.0,0.74,0.76,0.7,0.28,0.14,-0.05,0.0
+Older people income deprivation,0.74,1.0,0.56,0.48,0.53,0.04,-0.34,-0.29
+Bad health %,0.76,0.56,1.0,0.9,0.23,0.45,0.31,0.02
+Disabled %,0.7,0.48,0.9,1.0,0.22,0.55,0.4,0.02
+No car %,0.28,0.53,0.23,0.22,1.0,0.09,-0.38,-0.84
+66+ living alone %,0.14,0.04,0.45,0.55,0.09,1.0,0.73,0.1
+Aged 65+ %,-0.05,-0.34,0.31,0.4,-0.38,0.73,1.0,0.45
+Geographical barriers,0.0,-0.29,0.02,0.02,-0.84,0.1,0.45,1.0

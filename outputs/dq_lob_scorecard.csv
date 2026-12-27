@@ -1,0 +1,13 @@
+dimension,field,rule,records_failing,pct_passing,rag,records_checked
+Completeness,nhs_number,NHS number recorded,93,98.57,Green,6526
+Completeness,ethnicity,Ethnicity recorded,552,91.54,Red,6526
+Completeness,lsoa_code,Home LSOA recorded,218,96.66,Amber,6526
+Validity,nhs_number,NHS number passes Modulus 11 check,61,99.07,Green,6526
+Validity,lsoa_code,LSOA code is a valid Cambridgeshire LSOA,30,99.54,Green,6526
+Validity,outcome,Outcome is from the approved list,73,98.88,Green,6526
+Validity,date_of_birth,Age at contact between 18 and 110,30,99.54,Green,6526
+Validity,contact_date,Contact date not after extract date,12,99.82,Green,6526
+Validity,contact_date,Contact date within reporting year,0,100.0,Green,6526
+Consistency,team,Team matches district of home LSOA,64,99.02,Green,6526
+Timeliness,recorded_date,Recorded within 30 days of contact,262,95.99,Amber,6526
+Uniqueness,contact_id,No duplicate contact records,77,98.82,Green,6526

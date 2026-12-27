@@ -1,0 +1,10 @@
+indicator_id,indicator,polarity,period,cambridgeshire,england,peer_median,peer_best,rank_in_peer_group,rank,group_size,quartile,vs_england,recent_trend
+22401,Falls admissions 65+ (per 100k),-1,2024/25,2148.1,1958.1,1981.1,1440.3,14 of 16,14,16,4,Worse,Worsening
+41401,Hip fractures 65+ (per 100k),-1,2024/25,578.6,535.8,519.9,495.4,14 of 16,14,16,4,Worse,Stable
+90280,ASC users with as much social contact as they like (%),1,2024/25,43.5,45.4,45.6,49.9,11 of 16,11,16,3,Worse,Stable
+90362,Healthy life expectancy - female (yrs),1,2022 - 24,61.5,61.3,63.1,66.9,12 of 16,12,16,3,Similar,Worsening
+90366,Life expectancy at birth - female (yrs),1,2023 - 25,84.6,83.5,84.0,85.6,6 of 16,6,16,2,Better,Stable
+90638,Carers with as much social contact as they like (%),1,2023/24,34.0,30.0,27.2,34.9,2 of 16,2,16,1,Better,Worsening
+92949,Dementia diagnosis rate 65+ (%),1,2026,60.5,66.3,63.8,69.7,12 of 16,12,16,3,Worse,Improving
+93701,Children in absolute low income families (%),-1,2024/25,12.6,19.8,15.1,8.3,6 of 16,6,16,2,Better,Improving
+93759,Households in fuel poverty (%),-1,2024,9.3,9.9,8.9,7.3,9 of 16,9,16,3,Lower (not tested),Improving

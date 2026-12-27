@@ -1,0 +1,316 @@
+area_code,area_name,year,age_group,population
+E07000008,Cambridge,2011,Aged 65+,14666
+E07000008,Cambridge,2012,Aged 65+,14962
+E07000008,Cambridge,2013,Aged 65+,15116
+E07000008,Cambridge,2014,Aged 65+,15449
+E07000008,Cambridge,2015,Aged 65+,15519
+E07000008,Cambridge,2016,Aged 65+,15631
+E07000008,Cambridge,2017,Aged 65+,15789
+E07000008,Cambridge,2018,Aged 65+,15985
+E07000008,Cambridge,2019,Aged 65+,16236
+E07000008,Cambridge,2020,Aged 65+,16449
+E07000008,Cambridge,2021,Aged 65+,16747
+E07000008,Cambridge,2022,Aged 65+,17089
+E07000008,Cambridge,2023,Aged 65+,17225
+E07000008,Cambridge,2024,Aged 65+,17442
+E07000008,Cambridge,2025,Aged 65+,17732
+E07000008,Cambridge,2011,Aged 85+,2736
+E07000008,Cambridge,2012,Aged 85+,2701
+E07000008,Cambridge,2013,Aged 85+,2706
+E07000008,Cambridge,2014,Aged 85+,2760
+E07000008,Cambridge,2015,Aged 85+,2681
+E07000008,Cambridge,2016,Aged 85+,2660
+E07000008,Cambridge,2017,Aged 85+,2501
+E07000008,Cambridge,2018,Aged 85+,2531
+E07000008,Cambridge,2019,Aged 85+,2522
+E07000008,Cambridge,2020,Aged 85+,2460
+E07000008,Cambridge,2021,Aged 85+,2476
+E07000008,Cambridge,2022,Aged 85+,2486
+E07000008,Cambridge,2023,Aged 85+,2514
+E07000008,Cambridge,2024,Aged 85+,2549
+E07000008,Cambridge,2025,Aged 85+,2598
+E07000008,Cambridge,2011,All ages,122725
+E07000008,Cambridge,2012,All ages,124679
+E07000008,Cambridge,2013,All ages,127819
+E07000008,Cambridge,2014,All ages,130432
+E07000008,Cambridge,2015,All ages,133654
+E07000008,Cambridge,2016,All ages,136054
+E07000008,Cambridge,2017,All ages,138462
+E07000008,Cambridge,2018,All ages,141726
+E07000008,Cambridge,2019,All ages,143153
+E07000008,Cambridge,2020,All ages,143741
+E07000008,Cambridge,2021,All ages,145022
+E07000008,Cambridge,2022,All ages,148886
+E07000008,Cambridge,2023,All ages,150619
+E07000008,Cambridge,2024,All ages,151666
+E07000008,Cambridge,2025,All ages,149872
+E07000009,East Cambridgeshire,2011,Aged 65+,14475
+E07000009,East Cambridgeshire,2012,Aged 65+,15183
+E07000009,East Cambridgeshire,2013,Aged 65+,15757
+E07000009,East Cambridgeshire,2014,Aged 65+,16250
+E07000009,East Cambridgeshire,2015,Aged 65+,16652
+E07000009,East Cambridgeshire,2016,Aged 65+,16910
+E07000009,East Cambridgeshire,2017,Aged 65+,17190
+E07000009,East Cambridgeshire,2018,Aged 65+,17381
+E07000009,East Cambridgeshire,2019,Aged 65+,17808
+E07000009,East Cambridgeshire,2020,Aged 65+,18009
+E07000009,East Cambridgeshire,2021,Aged 65+,18347
+E07000009,East Cambridgeshire,2022,Aged 65+,18812
+E07000009,East Cambridgeshire,2023,Aged 65+,19329
+E07000009,East Cambridgeshire,2024,Aged 65+,19698
+E07000009,East Cambridgeshire,2025,Aged 65+,20311
+E07000009,East Cambridgeshire,2011,Aged 85+,1920
+E07000009,East Cambridgeshire,2012,Aged 85+,1972
+E07000009,East Cambridgeshire,2013,Aged 85+,2076
+E07000009,East Cambridgeshire,2014,Aged 85+,2193
+E07000009,East Cambridgeshire,2015,Aged 85+,2189
+E07000009,East Cambridgeshire,2016,Aged 85+,2241
+E07000009,East Cambridgeshire,2017,Aged 85+,2283
+E07000009,East Cambridgeshire,2018,Aged 85+,2293
+E07000009,East Cambridgeshire,2019,Aged 85+,2343
+E07000009,East Cambridgeshire,2020,Aged 85+,2396
+E07000009,East Cambridgeshire,2021,Aged 85+,2481
+E07000009,East Cambridgeshire,2022,Aged 85+,2576
+E07000009,East Cambridgeshire,2023,Aged 85+,2623
+E07000009,East Cambridgeshire,2024,Aged 85+,2683
+E07000009,East Cambridgeshire,2025,Aged 85+,2756
+E07000009,East Cambridgeshire,2011,All ages,84245
+E07000009,East Cambridgeshire,2012,All ages,85101
+E07000009,East Cambridgeshire,2013,All ages,85483
+E07000009,East Cambridgeshire,2014,All ages,86316
+E07000009,East Cambridgeshire,2015,All ages,86757
+E07000009,East Cambridgeshire,2016,All ages,86952
+E07000009,East Cambridgeshire,2017,All ages,87016
+E07000009,East Cambridgeshire,2018,All ages,86885
+E07000009,East Cambridgeshire,2019,All ages,87010
+E07000009,East Cambridgeshire,2020,All ages,86948
+E07000009,East Cambridgeshire,2021,All ages,88125
+E07000009,East Cambridgeshire,2022,All ages,89567
+E07000009,East Cambridgeshire,2023,All ages,91657
+E07000009,East Cambridgeshire,2024,All ages,93197
+E07000009,East Cambridgeshire,2025,All ages,94599
+E07000010,Fenland,2011,Aged 65+,19495
+E07000010,Fenland,2012,Aged 65+,20105
+E07000010,Fenland,2013,Aged 65+,20685
+E07000010,Fenland,2014,Aged 65+,21271
+E07000010,Fenland,2015,Aged 65+,21680
+E07000010,Fenland,2016,Aged 65+,22077
+E07000010,Fenland,2017,Aged 65+,22415
+E07000010,Fenland,2018,Aged 65+,22704
+E07000010,Fenland,2019,Aged 65+,23043
+E07000010,Fenland,2020,Aged 65+,23273
+E07000010,Fenland,2021,Aged 65+,23576
+E07000010,Fenland,2022,Aged 65+,24054
+E07000010,Fenland,2023,Aged 65+,24246
+E07000010,Fenland,2024,Aged 65+,24637
+E07000010,Fenland,2025,Aged 65+,24903
+E07000010,Fenland,2011,Aged 85+,2563
+E07000010,Fenland,2012,Aged 85+,2638
+E07000010,Fenland,2013,Aged 85+,2708
+E07000010,Fenland,2014,Aged 85+,2809
+E07000010,Fenland,2015,Aged 85+,2828
+E07000010,Fenland,2016,Aged 85+,2933
+E07000010,Fenland,2017,Aged 85+,3017
+E07000010,Fenland,2018,Aged 85+,3023
+E07000010,Fenland,2019,Aged 85+,3051
+E07000010,Fenland,2020,Aged 85+,3084
+E07000010,Fenland,2021,Aged 85+,3073
+E07000010,Fenland,2022,Aged 85+,3185
+E07000010,Fenland,2023,Aged 85+,3194
+E07000010,Fenland,2024,Aged 85+,3336
+E07000010,Fenland,2025,Aged 85+,3350
+E07000010,Fenland,2011,All ages,95461
+E07000010,Fenland,2012,All ages,96429
+E07000010,Fenland,2013,All ages,97556
+E07000010,Fenland,2014,All ages,98571
+E07000010,Fenland,2015,All ages,99991
+E07000010,Fenland,2016,All ages,101075
+E07000010,Fenland,2017,All ages,102029
+E07000010,Fenland,2018,All ages,102346
+E07000010,Fenland,2019,All ages,102487
+E07000010,Fenland,2020,All ages,102228
+E07000010,Fenland,2021,All ages,102731
+E07000010,Fenland,2022,All ages,103317
+E07000010,Fenland,2023,All ages,104164
+E07000010,Fenland,2024,All ages,105442
+E07000010,Fenland,2025,All ages,105930
+E07000011,Huntingdonshire,2011,Aged 65+,27692
+E07000011,Huntingdonshire,2012,Aged 65+,29326
+E07000011,Huntingdonshire,2013,Aged 65+,30539
+E07000011,Huntingdonshire,2014,Aged 65+,31925
+E07000011,Huntingdonshire,2015,Aged 65+,32911
+E07000011,Huntingdonshire,2016,Aged 65+,33754
+E07000011,Huntingdonshire,2017,Aged 65+,34377
+E07000011,Huntingdonshire,2018,Aged 65+,34936
+E07000011,Huntingdonshire,2019,Aged 65+,35586
+E07000011,Huntingdonshire,2020,Aged 65+,36088
+E07000011,Huntingdonshire,2021,Aged 65+,36851
+E07000011,Huntingdonshire,2022,Aged 65+,37515
+E07000011,Huntingdonshire,2023,Aged 65+,38169
+E07000011,Huntingdonshire,2024,Aged 65+,39177
+E07000011,Huntingdonshire,2025,Aged 65+,40212
+E07000011,Huntingdonshire,2011,Aged 85+,3392
+E07000011,Huntingdonshire,2012,Aged 85+,3566
+E07000011,Huntingdonshire,2013,Aged 85+,3669
+E07000011,Huntingdonshire,2014,Aged 85+,3836
+E07000011,Huntingdonshire,2015,Aged 85+,3950
+E07000011,Huntingdonshire,2016,Aged 85+,4017
+E07000011,Huntingdonshire,2017,Aged 85+,4091
+E07000011,Huntingdonshire,2018,Aged 85+,4113
+E07000011,Huntingdonshire,2019,Aged 85+,4267
+E07000011,Huntingdonshire,2020,Aged 85+,4254
+E07000011,Huntingdonshire,2021,Aged 85+,4367
+E07000011,Huntingdonshire,2022,Aged 85+,4584
+E07000011,Huntingdonshire,2023,Aged 85+,4701
+E07000011,Huntingdonshire,2024,Aged 85+,4958
+E07000011,Huntingdonshire,2025,Aged 85+,5121
+E07000011,Huntingdonshire,2011,All ages,170039
+E07000011,Huntingdonshire,2012,All ages,171437
+E07000011,Huntingdonshire,2013,All ages,172540
+E07000011,Huntingdonshire,2014,All ages,174283
+E07000011,Huntingdonshire,2015,All ages,175647
+E07000011,Huntingdonshire,2016,All ages,176425
+E07000011,Huntingdonshire,2017,All ages,176743
+E07000011,Huntingdonshire,2018,All ages,176909
+E07000011,Huntingdonshire,2019,All ages,176968
+E07000011,Huntingdonshire,2020,All ages,177816
+E07000011,Huntingdonshire,2021,All ages,181827
+E07000011,Huntingdonshire,2022,All ages,184150
+E07000011,Huntingdonshire,2023,All ages,187156
+E07000011,Huntingdonshire,2024,All ages,190370
+E07000011,Huntingdonshire,2025,All ages,191941
+E07000012,South Cambridgeshire,2011,Aged 65+,25023
+E07000012,South Cambridgeshire,2012,Aged 65+,26471
+E07000012,South Cambridgeshire,2013,Aged 65+,27445
+E07000012,South Cambridgeshire,2014,Aged 65+,28203
+E07000012,South Cambridgeshire,2015,Aged 65+,28795
+E07000012,South Cambridgeshire,2016,Aged 65+,29307
+E07000012,South Cambridgeshire,2017,Aged 65+,29856
+E07000012,South Cambridgeshire,2018,Aged 65+,30306
+E07000012,South Cambridgeshire,2019,Aged 65+,30793
+E07000012,South Cambridgeshire,2020,Aged 65+,31392
+E07000012,South Cambridgeshire,2021,Aged 65+,32097
+E07000012,South Cambridgeshire,2022,Aged 65+,32780
+E07000012,South Cambridgeshire,2023,Aged 65+,33531
+E07000012,South Cambridgeshire,2024,Aged 65+,34339
+E07000012,South Cambridgeshire,2025,Aged 65+,34991
+E07000012,South Cambridgeshire,2011,Aged 85+,3449
+E07000012,South Cambridgeshire,2012,Aged 85+,3648
+E07000012,South Cambridgeshire,2013,Aged 85+,3735
+E07000012,South Cambridgeshire,2014,Aged 85+,3864
+E07000012,South Cambridgeshire,2015,Aged 85+,3942
+E07000012,South Cambridgeshire,2016,Aged 85+,4046
+E07000012,South Cambridgeshire,2017,Aged 85+,4132
+E07000012,South Cambridgeshire,2018,Aged 85+,4167
+E07000012,South Cambridgeshire,2019,Aged 85+,4239
+E07000012,South Cambridgeshire,2020,Aged 85+,4420
+E07000012,South Cambridgeshire,2021,Aged 85+,4518
+E07000012,South Cambridgeshire,2022,Aged 85+,4728
+E07000012,South Cambridgeshire,2023,Aged 85+,4845
+E07000012,South Cambridgeshire,2024,Aged 85+,5056
+E07000012,South Cambridgeshire,2025,Aged 85+,5235
+E07000012,South Cambridgeshire,2011,All ages,149842
+E07000012,South Cambridgeshire,2012,All ages,151133
+E07000012,South Cambridgeshire,2013,All ages,151598
+E07000012,South Cambridgeshire,2014,All ages,153423
+E07000012,South Cambridgeshire,2015,All ages,154962
+E07000012,South Cambridgeshire,2016,All ages,156780
+E07000012,South Cambridgeshire,2017,All ages,157215
+E07000012,South Cambridgeshire,2018,All ages,157810
+E07000012,South Cambridgeshire,2019,All ages,159031
+E07000012,South Cambridgeshire,2020,All ages,160548
+E07000012,South Cambridgeshire,2021,All ages,163042
+E07000012,South Cambridgeshire,2022,All ages,165766
+E07000012,South Cambridgeshire,2023,All ages,169601
+E07000012,South Cambridgeshire,2024,All ages,172543
+E07000012,South Cambridgeshire,2025,All ages,174641
+E10000003,Cambridgeshire,2011,Aged 65+,101351
+E10000003,Cambridgeshire,2012,Aged 65+,106047
+E10000003,Cambridgeshire,2013,Aged 65+,109542
+E10000003,Cambridgeshire,2014,Aged 65+,113098
+E10000003,Cambridgeshire,2015,Aged 65+,115557
+E10000003,Cambridgeshire,2016,Aged 65+,117679
+E10000003,Cambridgeshire,2017,Aged 65+,119627
+E10000003,Cambridgeshire,2018,Aged 65+,121312
+E10000003,Cambridgeshire,2019,Aged 65+,123466
+E10000003,Cambridgeshire,2020,Aged 65+,125211
+E10000003,Cambridgeshire,2021,Aged 65+,127618
+E10000003,Cambridgeshire,2022,Aged 65+,130250
+E10000003,Cambridgeshire,2023,Aged 65+,132500
+E10000003,Cambridgeshire,2024,Aged 65+,135293
+E10000003,Cambridgeshire,2025,Aged 65+,138149
+E10000003,Cambridgeshire,2011,Aged 85+,14060
+E10000003,Cambridgeshire,2012,Aged 85+,14525
+E10000003,Cambridgeshire,2013,Aged 85+,14894
+E10000003,Cambridgeshire,2014,Aged 85+,15462
+E10000003,Cambridgeshire,2015,Aged 85+,15590
+E10000003,Cambridgeshire,2016,Aged 85+,15897
+E10000003,Cambridgeshire,2017,Aged 85+,16024
+E10000003,Cambridgeshire,2018,Aged 85+,16127
+E10000003,Cambridgeshire,2019,Aged 85+,16422
+E10000003,Cambridgeshire,2020,Aged 85+,16614
+E10000003,Cambridgeshire,2021,Aged 85+,16915
+E10000003,Cambridgeshire,2022,Aged 85+,17559
+E10000003,Cambridgeshire,2023,Aged 85+,17877
+E10000003,Cambridgeshire,2024,Aged 85+,18582
+E10000003,Cambridgeshire,2025,Aged 85+,19060
+E10000003,Cambridgeshire,2011,All ages,622312
+E10000003,Cambridgeshire,2012,All ages,628779
+E10000003,Cambridgeshire,2013,All ages,634996
+E10000003,Cambridgeshire,2014,All ages,643025
+E10000003,Cambridgeshire,2015,All ages,651011
+E10000003,Cambridgeshire,2016,All ages,657286
+E10000003,Cambridgeshire,2017,All ages,661465
+E10000003,Cambridgeshire,2018,All ages,665676
+E10000003,Cambridgeshire,2019,All ages,668649
+E10000003,Cambridgeshire,2020,All ages,671281
+E10000003,Cambridgeshire,2021,All ages,680747
+E10000003,Cambridgeshire,2022,All ages,691686
+E10000003,Cambridgeshire,2023,All ages,703197
+E10000003,Cambridgeshire,2024,All ages,713218
+E10000003,Cambridgeshire,2025,All ages,716983
+E92000001,England,2011,Aged 65+,8729667
+E92000001,England,2012,Aged 65+,9046937
+E92000001,England,2013,Aged 65+,9284401
+E92000001,England,2014,Aged 65+,9504466
+E92000001,England,2015,Aged 65+,9661335
+E92000001,England,2016,Aged 65+,9816615
+E92000001,England,2017,Aged 65+,9950621
+E92000001,England,2018,Aged 65+,10082761
+E92000001,England,2019,Aged 65+,10243221
+E92000001,England,2020,Aged 65+,10332210
+E92000001,England,2021,Aged 65+,10469044
+E92000001,England,2022,Aged 65+,10641877
+E92000001,England,2023,Aged 65+,10811307
+E92000001,England,2024,Aged 65+,11018174
+E92000001,England,2025,Aged 65+,11234391
+E92000001,England,2011,Aged 85+,1193318
+E92000001,England,2012,Aged 85+,1218682
+E92000001,England,2013,Aged 85+,1233598
+E92000001,England,2014,Aged 85+,1268425
+E92000001,England,2015,Aged 85+,1284214
+E92000001,England,2016,Aged 85+,1311892
+E92000001,England,2017,Aged 85+,1331892
+E92000001,England,2018,Aged 85+,1340424
+E92000001,England,2019,Aged 85+,1368021
+E92000001,England,2020,Aged 85+,1370916
+E92000001,England,2021,Aged 85+,1393775
+E92000001,England,2022,Aged 85+,1425100
+E92000001,England,2023,Aged 85+,1448097
+E92000001,England,2024,Aged 85+,1486417
+E92000001,England,2025,Aged 85+,1519243
+E92000001,England,2011,All ages,53107169
+E92000001,England,2012,All ages,53506812
+E92000001,England,2013,All ages,53918686
+E92000001,England,2014,All ages,54370319
+E92000001,England,2015,All ages,54808676
+E92000001,England,2016,All ages,55289034
+E92000001,England,2017,All ages,55619548
+E92000001,England,2018,All ages,55924528
+E92000001,England,2019,All ages,56230056
+E92000001,England,2020,All ages,56325961
+E92000001,England,2021,All ages,56554891
+E92000001,England,2022,All ages,57189701
+E92000001,England,2023,All ages,57990791
+E92000001,England,2024,All ages,58607170
+E92000001,England,2025,All ages,58834812

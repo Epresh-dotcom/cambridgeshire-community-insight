@@ -1,0 +1,397 @@
+area_code,area_name,age_group,year,population,type,lower_95,upper_95
+E07000008,Cambridge,Aged 65+,2011,14666,Actual,,
+E07000008,Cambridge,Aged 65+,2012,14962,Actual,,
+E07000008,Cambridge,Aged 65+,2013,15116,Actual,,
+E07000008,Cambridge,Aged 65+,2014,15449,Actual,,
+E07000008,Cambridge,Aged 65+,2015,15519,Actual,,
+E07000008,Cambridge,Aged 65+,2016,15631,Actual,,
+E07000008,Cambridge,Aged 65+,2017,15789,Actual,,
+E07000008,Cambridge,Aged 65+,2018,15985,Actual,,
+E07000008,Cambridge,Aged 65+,2019,16236,Actual,,
+E07000008,Cambridge,Aged 65+,2020,16449,Actual,,
+E07000008,Cambridge,Aged 65+,2021,16747,Actual,,
+E07000008,Cambridge,Aged 65+,2022,17089,Actual,,
+E07000008,Cambridge,Aged 65+,2023,17225,Actual,,
+E07000008,Cambridge,Aged 65+,2024,17442,Actual,,
+E07000008,Cambridge,Aged 65+,2025,17732,Actual,,
+E07000008,Cambridge,Aged 65+,2026,17913,Forecast,17707.0,18120.0
+E07000008,Cambridge,Aged 65+,2027,18144,Forecast,17928.0,18359.0
+E07000008,Cambridge,Aged 65+,2028,18374,Forecast,18149.0,18598.0
+E07000008,Cambridge,Aged 65+,2029,18604,Forecast,18370.0,18839.0
+E07000008,Cambridge,Aged 65+,2030,18835,Forecast,18589.0,19080.0
+E07000008,Cambridge,Aged 65+,2031,19065,Forecast,18808.0,19322.0
+E07000008,Cambridge,Aged 65+,2032,19295,Forecast,19026.0,19564.0
+E07000008,Cambridge,Aged 85+,2011,2736,Actual,,
+E07000008,Cambridge,Aged 85+,2012,2701,Actual,,
+E07000008,Cambridge,Aged 85+,2013,2706,Actual,,
+E07000008,Cambridge,Aged 85+,2014,2760,Actual,,
+E07000008,Cambridge,Aged 85+,2015,2681,Actual,,
+E07000008,Cambridge,Aged 85+,2016,2660,Actual,,
+E07000008,Cambridge,Aged 85+,2017,2501,Actual,,
+E07000008,Cambridge,Aged 85+,2018,2531,Actual,,
+E07000008,Cambridge,Aged 85+,2019,2522,Actual,,
+E07000008,Cambridge,Aged 85+,2020,2460,Actual,,
+E07000008,Cambridge,Aged 85+,2021,2476,Actual,,
+E07000008,Cambridge,Aged 85+,2022,2486,Actual,,
+E07000008,Cambridge,Aged 85+,2023,2514,Actual,,
+E07000008,Cambridge,Aged 85+,2024,2549,Actual,,
+E07000008,Cambridge,Aged 85+,2025,2598,Actual,,
+E07000008,Cambridge,Aged 85+,2026,2491,Forecast,2300.0,2682.0
+E07000008,Cambridge,Aged 85+,2027,2483,Forecast,2284.0,2682.0
+E07000008,Cambridge,Aged 85+,2028,2474,Forecast,2266.0,2681.0
+E07000008,Cambridge,Aged 85+,2029,2465,Forecast,2248.0,2682.0
+E07000008,Cambridge,Aged 85+,2030,2457,Forecast,2230.0,2683.0
+E07000008,Cambridge,Aged 85+,2031,2448,Forecast,2210.0,2685.0
+E07000008,Cambridge,Aged 85+,2032,2439,Forecast,2191.0,2688.0
+E07000008,Cambridge,All ages,2011,122725,Actual,,
+E07000008,Cambridge,All ages,2012,124679,Actual,,
+E07000008,Cambridge,All ages,2013,127819,Actual,,
+E07000008,Cambridge,All ages,2014,130432,Actual,,
+E07000008,Cambridge,All ages,2015,133654,Actual,,
+E07000008,Cambridge,All ages,2016,136054,Actual,,
+E07000008,Cambridge,All ages,2017,138462,Actual,,
+E07000008,Cambridge,All ages,2018,141726,Actual,,
+E07000008,Cambridge,All ages,2019,143153,Actual,,
+E07000008,Cambridge,All ages,2020,143741,Actual,,
+E07000008,Cambridge,All ages,2021,145022,Actual,,
+E07000008,Cambridge,All ages,2022,148886,Actual,,
+E07000008,Cambridge,All ages,2023,150619,Actual,,
+E07000008,Cambridge,All ages,2024,151666,Actual,,
+E07000008,Cambridge,All ages,2025,149872,Actual,,
+E07000008,Cambridge,All ages,2026,154598,Forecast,150713.0,158482.0
+E07000008,Cambridge,All ages,2027,156381,Forecast,152338.0,160425.0
+E07000008,Cambridge,All ages,2028,158165,Forecast,153946.0,162384.0
+E07000008,Cambridge,All ages,2029,159948,Forecast,155539.0,164358.0
+E07000008,Cambridge,All ages,2030,161732,Forecast,157119.0,166346.0
+E07000008,Cambridge,All ages,2031,163516,Forecast,158687.0,168344.0
+E07000008,Cambridge,All ages,2032,165299,Forecast,160246.0,170353.0
+E07000009,East Cambridgeshire,Aged 65+,2011,14475,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2012,15183,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2013,15757,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2014,16250,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2015,16652,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2016,16910,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2017,17190,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2018,17381,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2019,17808,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2020,18009,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2021,18347,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2022,18812,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2023,19329,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2024,19698,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2025,20311,Actual,,
+E07000009,East Cambridgeshire,Aged 65+,2026,20364,Forecast,19880.0,20849.0
+E07000009,East Cambridgeshire,Aged 65+,2027,20721,Forecast,20217.0,21225.0
+E07000009,East Cambridgeshire,Aged 65+,2028,21078,Forecast,20552.0,21604.0
+E07000009,East Cambridgeshire,Aged 65+,2029,21435,Forecast,20885.0,21985.0
+E07000009,East Cambridgeshire,Aged 65+,2030,21792,Forecast,21217.0,22367.0
+E07000009,East Cambridgeshire,Aged 65+,2031,22149,Forecast,21547.0,22751.0
+E07000009,East Cambridgeshire,Aged 65+,2032,22506,Forecast,21876.0,23136.0
+E07000009,East Cambridgeshire,Aged 85+,2011,1920,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2012,1972,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2013,2076,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2014,2193,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2015,2189,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2016,2241,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2017,2283,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2018,2293,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2019,2343,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2020,2396,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2021,2481,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2022,2576,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2023,2623,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2024,2683,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2025,2756,Actual,,
+E07000009,East Cambridgeshire,Aged 85+,2026,2787,Forecast,2703.0,2872.0
+E07000009,East Cambridgeshire,Aged 85+,2027,2845,Forecast,2757.0,2933.0
+E07000009,East Cambridgeshire,Aged 85+,2028,2902,Forecast,2811.0,2994.0
+E07000009,East Cambridgeshire,Aged 85+,2029,2960,Forecast,2864.0,3055.0
+E07000009,East Cambridgeshire,Aged 85+,2030,3017,Forecast,2917.0,3117.0
+E07000009,East Cambridgeshire,Aged 85+,2031,3075,Forecast,2970.0,3180.0
+E07000009,East Cambridgeshire,Aged 85+,2032,3132,Forecast,3023.0,3242.0
+E07000009,East Cambridgeshire,All ages,2011,84245,Actual,,
+E07000009,East Cambridgeshire,All ages,2012,85101,Actual,,
+E07000009,East Cambridgeshire,All ages,2013,85483,Actual,,
+E07000009,East Cambridgeshire,All ages,2014,86316,Actual,,
+E07000009,East Cambridgeshire,All ages,2015,86757,Actual,,
+E07000009,East Cambridgeshire,All ages,2016,86952,Actual,,
+E07000009,East Cambridgeshire,All ages,2017,87016,Actual,,
+E07000009,East Cambridgeshire,All ages,2018,86885,Actual,,
+E07000009,East Cambridgeshire,All ages,2019,87010,Actual,,
+E07000009,East Cambridgeshire,All ages,2020,86948,Actual,,
+E07000009,East Cambridgeshire,All ages,2021,88125,Actual,,
+E07000009,East Cambridgeshire,All ages,2022,89567,Actual,,
+E07000009,East Cambridgeshire,All ages,2023,91657,Actual,,
+E07000009,East Cambridgeshire,All ages,2024,93197,Actual,,
+E07000009,East Cambridgeshire,All ages,2025,94599,Actual,,
+E07000009,East Cambridgeshire,All ages,2026,93588,Forecast,89794.0,97382.0
+E07000009,East Cambridgeshire,All ages,2027,94357,Forecast,90408.0,98306.0
+E07000009,East Cambridgeshire,All ages,2028,95126,Forecast,91005.0,99247.0
+E07000009,East Cambridgeshire,All ages,2029,95895,Forecast,91588.0,100202.0
+E07000009,East Cambridgeshire,All ages,2030,96664,Forecast,92158.0,101170.0
+E07000009,East Cambridgeshire,All ages,2031,97433,Forecast,92717.0,102149.0
+E07000009,East Cambridgeshire,All ages,2032,98202,Forecast,93266.0,103138.0
+E07000010,Fenland,Aged 65+,2011,19495,Actual,,
+E07000010,Fenland,Aged 65+,2012,20105,Actual,,
+E07000010,Fenland,Aged 65+,2013,20685,Actual,,
+E07000010,Fenland,Aged 65+,2014,21271,Actual,,
+E07000010,Fenland,Aged 65+,2015,21680,Actual,,
+E07000010,Fenland,Aged 65+,2016,22077,Actual,,
+E07000010,Fenland,Aged 65+,2017,22415,Actual,,
+E07000010,Fenland,Aged 65+,2018,22704,Actual,,
+E07000010,Fenland,Aged 65+,2019,23043,Actual,,
+E07000010,Fenland,Aged 65+,2020,23273,Actual,,
+E07000010,Fenland,Aged 65+,2021,23576,Actual,,
+E07000010,Fenland,Aged 65+,2022,24054,Actual,,
+E07000010,Fenland,Aged 65+,2023,24246,Actual,,
+E07000010,Fenland,Aged 65+,2024,24637,Actual,,
+E07000010,Fenland,Aged 65+,2025,24903,Actual,,
+E07000010,Fenland,Aged 65+,2026,25242,Forecast,25098.0,25385.0
+E07000010,Fenland,Aged 65+,2027,25560,Forecast,25411.0,25710.0
+E07000010,Fenland,Aged 65+,2028,25879,Forecast,25723.0,26035.0
+E07000010,Fenland,Aged 65+,2029,26198,Forecast,26035.0,26361.0
+E07000010,Fenland,Aged 65+,2030,26517,Forecast,26347.0,26688.0
+E07000010,Fenland,Aged 65+,2031,26836,Forecast,26658.0,27014.0
+E07000010,Fenland,Aged 65+,2032,27155,Forecast,26968.0,27342.0
+E07000010,Fenland,Aged 85+,2011,2563,Actual,,
+E07000010,Fenland,Aged 85+,2012,2638,Actual,,
+E07000010,Fenland,Aged 85+,2013,2708,Actual,,
+E07000010,Fenland,Aged 85+,2014,2809,Actual,,
+E07000010,Fenland,Aged 85+,2015,2828,Actual,,
+E07000010,Fenland,Aged 85+,2016,2933,Actual,,
+E07000010,Fenland,Aged 85+,2017,3017,Actual,,
+E07000010,Fenland,Aged 85+,2018,3023,Actual,,
+E07000010,Fenland,Aged 85+,2019,3051,Actual,,
+E07000010,Fenland,Aged 85+,2020,3084,Actual,,
+E07000010,Fenland,Aged 85+,2021,3073,Actual,,
+E07000010,Fenland,Aged 85+,2022,3185,Actual,,
+E07000010,Fenland,Aged 85+,2023,3194,Actual,,
+E07000010,Fenland,Aged 85+,2024,3336,Actual,,
+E07000010,Fenland,Aged 85+,2025,3350,Actual,,
+E07000010,Fenland,Aged 85+,2026,3376,Forecast,3263.0,3489.0
+E07000010,Fenland,Aged 85+,2027,3422,Forecast,3304.0,3540.0
+E07000010,Fenland,Aged 85+,2028,3468,Forecast,3345.0,3591.0
+E07000010,Fenland,Aged 85+,2029,3515,Forecast,3386.0,3643.0
+E07000010,Fenland,Aged 85+,2030,3561,Forecast,3427.0,3696.0
+E07000010,Fenland,Aged 85+,2031,3608,Forecast,3467.0,3748.0
+E07000010,Fenland,Aged 85+,2032,3654,Forecast,3507.0,3801.0
+E07000010,Fenland,All ages,2011,95461,Actual,,
+E07000010,Fenland,All ages,2012,96429,Actual,,
+E07000010,Fenland,All ages,2013,97556,Actual,,
+E07000010,Fenland,All ages,2014,98571,Actual,,
+E07000010,Fenland,All ages,2015,99991,Actual,,
+E07000010,Fenland,All ages,2016,101075,Actual,,
+E07000010,Fenland,All ages,2017,102029,Actual,,
+E07000010,Fenland,All ages,2018,102346,Actual,,
+E07000010,Fenland,All ages,2019,102487,Actual,,
+E07000010,Fenland,All ages,2020,102228,Actual,,
+E07000010,Fenland,All ages,2021,102731,Actual,,
+E07000010,Fenland,All ages,2022,103317,Actual,,
+E07000010,Fenland,All ages,2023,104164,Actual,,
+E07000010,Fenland,All ages,2024,105442,Actual,,
+E07000010,Fenland,All ages,2025,105930,Actual,,
+E07000010,Fenland,All ages,2026,105927,Forecast,104462.0,107392.0
+E07000010,Fenland,All ages,2027,106433,Forecast,104909.0,107958.0
+E07000010,Fenland,All ages,2028,106940,Forecast,105349.0,108531.0
+E07000010,Fenland,All ages,2029,107447,Forecast,105784.0,109110.0
+E07000010,Fenland,All ages,2030,107954,Forecast,106214.0,109694.0
+E07000010,Fenland,All ages,2031,108461,Forecast,106640.0,110282.0
+E07000010,Fenland,All ages,2032,108968,Forecast,107062.0,110874.0
+E07000011,Huntingdonshire,Aged 65+,2011,27692,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2012,29326,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2013,30539,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2014,31925,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2015,32911,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2016,33754,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2017,34377,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2018,34936,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2019,35586,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2020,36088,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2021,36851,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2022,37515,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2023,38169,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2024,39177,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2025,40212,Actual,,
+E07000011,Huntingdonshire,Aged 65+,2026,40470,Forecast,39886.0,41055.0
+E07000011,Huntingdonshire,Aged 65+,2027,41161,Forecast,40553.0,41770.0
+E07000011,Huntingdonshire,Aged 65+,2028,41852,Forecast,41217.0,42487.0
+E07000011,Huntingdonshire,Aged 65+,2029,42543,Forecast,41879.0,43207.0
+E07000011,Huntingdonshire,Aged 65+,2030,43234,Forecast,42540.0,43928.0
+E07000011,Huntingdonshire,Aged 65+,2031,43925,Forecast,43198.0,44651.0
+E07000011,Huntingdonshire,Aged 65+,2032,44616,Forecast,43855.0,45376.0
+E07000011,Huntingdonshire,Aged 85+,2011,3392,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2012,3566,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2013,3669,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2014,3836,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2015,3950,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2016,4017,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2017,4091,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2018,4113,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2019,4267,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2020,4254,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2021,4367,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2022,4584,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2023,4701,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2024,4958,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2025,5121,Actual,,
+E07000011,Huntingdonshire,Aged 85+,2026,5083,Forecast,4793.0,5373.0
+E07000011,Huntingdonshire,Aged 85+,2027,5197,Forecast,4895.0,5499.0
+E07000011,Huntingdonshire,Aged 85+,2028,5311,Forecast,4996.0,5626.0
+E07000011,Huntingdonshire,Aged 85+,2029,5424,Forecast,5095.0,5753.0
+E07000011,Huntingdonshire,Aged 85+,2030,5538,Forecast,5193.0,5882.0
+E07000011,Huntingdonshire,Aged 85+,2031,5651,Forecast,5291.0,6012.0
+E07000011,Huntingdonshire,Aged 85+,2032,5765,Forecast,5387.0,6142.0
+E07000011,Huntingdonshire,All ages,2011,170039,Actual,,
+E07000011,Huntingdonshire,All ages,2012,171437,Actual,,
+E07000011,Huntingdonshire,All ages,2013,172540,Actual,,
+E07000011,Huntingdonshire,All ages,2014,174283,Actual,,
+E07000011,Huntingdonshire,All ages,2015,175647,Actual,,
+E07000011,Huntingdonshire,All ages,2016,176425,Actual,,
+E07000011,Huntingdonshire,All ages,2017,176743,Actual,,
+E07000011,Huntingdonshire,All ages,2018,176909,Actual,,
+E07000011,Huntingdonshire,All ages,2019,176968,Actual,,
+E07000011,Huntingdonshire,All ages,2020,177816,Actual,,
+E07000011,Huntingdonshire,All ages,2021,181827,Actual,,
+E07000011,Huntingdonshire,All ages,2022,184150,Actual,,
+E07000011,Huntingdonshire,All ages,2023,187156,Actual,,
+E07000011,Huntingdonshire,All ages,2024,190370,Actual,,
+E07000011,Huntingdonshire,All ages,2025,191941,Actual,,
+E07000011,Huntingdonshire,All ages,2026,191695,Forecast,185747.0,197644.0
+E07000011,Huntingdonshire,All ages,2027,193403,Forecast,187212.0,199594.0
+E07000011,Huntingdonshire,All ages,2028,195111,Forecast,188650.0,201571.0
+E07000011,Huntingdonshire,All ages,2029,196818,Forecast,190066.0,203570.0
+E07000011,Huntingdonshire,All ages,2030,198526,Forecast,191462.0,205590.0
+E07000011,Huntingdonshire,All ages,2031,200233,Forecast,192840.0,207627.0
+E07000011,Huntingdonshire,All ages,2032,201941,Forecast,194203.0,209679.0
+E07000012,South Cambridgeshire,Aged 65+,2011,25023,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2012,26471,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2013,27445,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2014,28203,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2015,28795,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2016,29307,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2017,29856,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2018,30306,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2019,30793,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2020,31392,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2021,32097,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2022,32780,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2023,33531,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2024,34339,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2025,34991,Actual,,
+E07000012,South Cambridgeshire,Aged 65+,2026,35383,Forecast,34844.0,35923.0
+E07000012,South Cambridgeshire,Aged 65+,2027,36005,Forecast,35444.0,36566.0
+E07000012,South Cambridgeshire,Aged 65+,2028,36627,Forecast,36041.0,37212.0
+E07000012,South Cambridgeshire,Aged 65+,2029,37249,Forecast,36637.0,37860.0
+E07000012,South Cambridgeshire,Aged 65+,2030,37870,Forecast,37230.0,38510.0
+E07000012,South Cambridgeshire,Aged 65+,2031,38492,Forecast,37822.0,39162.0
+E07000012,South Cambridgeshire,Aged 65+,2032,39114,Forecast,38412.0,39815.0
+E07000012,South Cambridgeshire,Aged 85+,2011,3449,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2012,3648,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2013,3735,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2014,3864,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2015,3942,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2016,4046,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2017,4132,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2018,4167,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2019,4239,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2020,4420,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2021,4518,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2022,4728,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2023,4845,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2024,5056,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2025,5235,Actual,,
+E07000012,South Cambridgeshire,Aged 85+,2026,5250,Forecast,5025.0,5476.0
+E07000012,South Cambridgeshire,Aged 85+,2027,5378,Forecast,5144.0,5613.0
+E07000012,South Cambridgeshire,Aged 85+,2028,5506,Forecast,5261.0,5751.0
+E07000012,South Cambridgeshire,Aged 85+,2029,5634,Forecast,5378.0,5889.0
+E07000012,South Cambridgeshire,Aged 85+,2030,5761,Forecast,5493.0,6029.0
+E07000012,South Cambridgeshire,Aged 85+,2031,5889,Forecast,5609.0,6169.0
+E07000012,South Cambridgeshire,Aged 85+,2032,6017,Forecast,5723.0,6310.0
+E07000012,South Cambridgeshire,All ages,2011,149842,Actual,,
+E07000012,South Cambridgeshire,All ages,2012,151133,Actual,,
+E07000012,South Cambridgeshire,All ages,2013,151598,Actual,,
+E07000012,South Cambridgeshire,All ages,2014,153423,Actual,,
+E07000012,South Cambridgeshire,All ages,2015,154962,Actual,,
+E07000012,South Cambridgeshire,All ages,2016,156780,Actual,,
+E07000012,South Cambridgeshire,All ages,2017,157215,Actual,,
+E07000012,South Cambridgeshire,All ages,2018,157810,Actual,,
+E07000012,South Cambridgeshire,All ages,2019,159031,Actual,,
+E07000012,South Cambridgeshire,All ages,2020,160548,Actual,,
+E07000012,South Cambridgeshire,All ages,2021,163042,Actual,,
+E07000012,South Cambridgeshire,All ages,2022,165766,Actual,,
+E07000012,South Cambridgeshire,All ages,2023,169601,Actual,,
+E07000012,South Cambridgeshire,All ages,2024,172543,Actual,,
+E07000012,South Cambridgeshire,All ages,2025,174641,Actual,,
+E07000012,South Cambridgeshire,All ages,2026,174823,Forecast,169985.0,179662.0
+E07000012,South Cambridgeshire,All ages,2027,176810,Forecast,171774.0,181846.0
+E07000012,South Cambridgeshire,All ages,2028,178796,Forecast,173541.0,184052.0
+E07000012,South Cambridgeshire,All ages,2029,180783,Forecast,175291.0,186276.0
+E07000012,South Cambridgeshire,All ages,2030,182770,Forecast,177024.0,188516.0
+E07000012,South Cambridgeshire,All ages,2031,184756,Forecast,178742.0,190770.0
+E07000012,South Cambridgeshire,All ages,2032,186743,Forecast,180448.0,193038.0
+E10000003,Cambridgeshire,Aged 65+,2011,101351,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2012,106047,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2013,109542,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2014,113098,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2015,115557,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2016,117679,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2017,119627,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2018,121312,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2019,123466,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2020,125211,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2021,127618,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2022,130250,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2023,132500,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2024,135293,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2025,138149,Actual,,
+E10000003,Cambridgeshire,Aged 65+,2026,139373,Forecast,137750.0,140995.0
+E10000003,Cambridgeshire,Aged 65+,2027,141591,Forecast,139903.0,143280.0
+E10000003,Cambridgeshire,Aged 65+,2028,143810,Forecast,142048.0,145572.0
+E10000003,Cambridgeshire,Aged 65+,2029,146029,Forecast,144188.0,147870.0
+E10000003,Cambridgeshire,Aged 65+,2030,148248,Forecast,146321.0,150174.0
+E10000003,Cambridgeshire,Aged 65+,2031,150466,Forecast,148450.0,152483.0
+E10000003,Cambridgeshire,Aged 65+,2032,152685,Forecast,150575.0,154796.0
+E10000003,Cambridgeshire,Aged 85+,2011,14060,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2012,14525,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2013,14894,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2014,15462,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2015,15590,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2016,15897,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2017,16024,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2018,16127,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2019,16422,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2020,16614,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2021,16915,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2022,17559,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2023,17877,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2024,18582,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2025,19060,Actual,,
+E10000003,Cambridgeshire,Aged 85+,2026,18988,Forecast,18196.0,19780.0
+E10000003,Cambridgeshire,Aged 85+,2027,19325,Forecast,18500.0,20149.0
+E10000003,Cambridgeshire,Aged 85+,2028,19661,Forecast,18801.0,20521.0
+E10000003,Cambridgeshire,Aged 85+,2029,19997,Forecast,19098.0,20897.0
+E10000003,Cambridgeshire,Aged 85+,2030,20334,Forecast,19393.0,21274.0
+E10000003,Cambridgeshire,Aged 85+,2031,20670,Forecast,19686.0,21655.0
+E10000003,Cambridgeshire,Aged 85+,2032,21007,Forecast,19976.0,22037.0
+E10000003,Cambridgeshire,All ages,2011,622312,Actual,,
+E10000003,Cambridgeshire,All ages,2012,628779,Actual,,
+E10000003,Cambridgeshire,All ages,2013,634996,Actual,,
+E10000003,Cambridgeshire,All ages,2014,643025,Actual,,
+E10000003,Cambridgeshire,All ages,2015,651011,Actual,,
+E10000003,Cambridgeshire,All ages,2016,657286,Actual,,
+E10000003,Cambridgeshire,All ages,2017,661465,Actual,,
+E10000003,Cambridgeshire,All ages,2018,665676,Actual,,
+E10000003,Cambridgeshire,All ages,2019,668649,Actual,,
+E10000003,Cambridgeshire,All ages,2020,671281,Actual,,
+E10000003,Cambridgeshire,All ages,2021,680747,Actual,,
+E10000003,Cambridgeshire,All ages,2022,691686,Actual,,
+E10000003,Cambridgeshire,All ages,2023,703197,Actual,,
+E10000003,Cambridgeshire,All ages,2024,713218,Actual,,
+E10000003,Cambridgeshire,All ages,2025,716983,Actual,,
+E10000003,Cambridgeshire,All ages,2026,720631,Forecast,706754.0,734508.0
+E10000003,Cambridgeshire,All ages,2027,727385,Forecast,712941.0,741828.0
+E10000003,Cambridgeshire,All ages,2028,734138,Forecast,719067.0,749209.0
+E10000003,Cambridgeshire,All ages,2029,740892,Forecast,725140.0,756644.0
+E10000003,Cambridgeshire,All ages,2030,747646,Forecast,731166.0,764125.0
+E10000003,Cambridgeshire,All ages,2031,754399,Forecast,737151.0,771647.0
+E10000003,Cambridgeshire,All ages,2032,761153,Forecast,743101.0,779205.0

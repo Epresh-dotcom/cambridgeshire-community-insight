@@ -1,0 +1,396 @@
+lsoa_code,lsoa_name,lad_code,ruc_code,ruc_name,urban_rural,lat,lon,area_km2
+E01017943,Cambridge 006A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2107,0.143228,0.462
+E01017944,Cambridge 006B,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2166,0.165108,0.421
+E01017945,Cambridge 006C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2106,0.15217,0.874
+E01017946,Cambridge 006D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2124,0.158595,0.347
+E01017947,Cambridge 006E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2005,0.168422,1.475
+E01017948,Cambridge 006F,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2145,0.17073,0.309
+E01017949,Cambridge 002A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2181,0.114191,0.281
+E01017950,Cambridge 002B,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2135,0.115844,0.137
+E01017951,Cambridge 002C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2273,0.111096,0.34
+E01017952,Cambridge 002D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2281,0.118882,0.259
+E01017953,Cambridge 002E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2215,0.115772,0.264
+E01017954,Cambridge 002F,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2251,0.122588,0.225
+E01017955,Cambridge 005A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2232,0.107858,0.457
+E01017959,Cambridge 011A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1834,0.167634,0.394
+E01017960,Cambridge 011B,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1773,0.173322,1.706
+E01017961,Cambridge 011C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1873,0.164123,0.275
+E01017962,Cambridge 011D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1953,0.17149,0.786
+E01017963,Cambridge 011E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1897,0.179995,0.204
+E01017964,Cambridge 011F,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1887,0.173376,0.268
+E01017965,Cambridge 010A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1912,0.14728,0.226
+E01017967,Cambridge 010C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1927,0.157916,0.627
+E01017968,Cambridge 010D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.189,0.155251,0.25
+E01017969,Cambridge 010E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1874,0.158566,0.247
+E01017971,Cambridge 003B,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2322,0.157972,1.392
+E01017972,Cambridge 003C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2207,0.154339,0.387
+E01017973,Cambridge 003D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2196,0.13783,0.299
+E01017974,Cambridge 003E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2242,0.144259,0.194
+E01017975,Cambridge 001A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2284,0.132677,0.235
+E01017976,Cambridge 001B,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2281,0.142853,0.37
+E01017977,Cambridge 001C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2255,0.137119,0.22
+E01017978,Cambridge 001D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2297,0.125726,0.366
+E01017979,Cambridge 001E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2323,0.122523,0.186
+E01017980,Cambridge 001F,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2327,0.131841,0.202
+E01017983,Cambridge 007C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2086,0.132432,0.449
+E01017985,Cambridge 007E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1976,0.111606,0.619
+E01017987,Cambridge 008A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1972,0.136432,0.296
+E01017988,Cambridge 008B,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1996,0.133185,0.135
+E01017989,Cambridge 008C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2046,0.140449,0.229
+E01017990,Cambridge 008D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2014,0.142125,0.197
+E01017991,Cambridge 008E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2044,0.135549,0.237
+E01017992,Cambridge 013A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1829,0.150233,0.418
+E01017994,Cambridge 013C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1823,0.158904,0.416
+E01017995,Cambridge 013D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1733,0.147751,2.415
+E01017996,Cambridge 013E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1863,0.138311,0.282
+E01017997,Cambridge 009A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2048,0.150408,0.598
+E01017998,Cambridge 009B,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2001,0.144668,0.169
+E01017999,Cambridge 009C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1974,0.156842,0.416
+E01018000,Cambridge 009D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1976,0.148042,0.139
+E01018001,Cambridge 009E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1968,0.142869,0.185
+E01018005,Cambridge 014A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.196,0.123704,0.762
+E01018006,Cambridge 004A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2221,0.133546,0.26
+E01018007,Cambridge 004B,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2202,0.124086,0.491
+E01018008,Cambridge 004C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2164,0.130637,0.244
+E01018009,Cambridge 004D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2151,0.122467,0.355
+E01018010,Cambridge 004E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.213,0.131998,0.143
+E01018011,East Cambridgeshire 009A,E07000009,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1934,0.323964,41.51
+E01018012,East Cambridgeshire 009B,E07000009,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2244,0.250806,1.728
+E01018013,East Cambridgeshire 008A,E07000009,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2634,0.326509,8.429
+E01018014,East Cambridgeshire 008B,E07000009,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2735,0.338048,1.402
+E01018015,East Cambridgeshire 008C,E07000009,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2943,0.316575,14.733
+E01018016,East Cambridgeshire 008D,E07000009,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2812,0.338762,1.179
+E01018017,East Cambridgeshire 011A,E07000009,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1977,0.479337,21.767
+E01018019,East Cambridgeshire 011B,E07000009,UN1,Urban: Nearer to a major town or city,Urban,52.2271,0.422358,3.918
+E01018020,East Cambridgeshire 002A,E07000009,RSF1,Smaller rural: Further from a major town or city,Rural,52.4457,0.215684,53.024
+E01018021,East Cambridgeshire 002B,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.4363,0.258776,4.316
+E01018022,East Cambridgeshire 002C,E07000009,RSF1,Smaller rural: Further from a major town or city,Rural,52.409,0.147739,18.131
+E01018023,East Cambridgeshire 011C,E07000009,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2005,0.400189,41.147
+E01018024,East Cambridgeshire 004A,E07000009,RSF1,Smaller rural: Further from a major town or city,Rural,52.4177,0.343607,25.375
+E01018025,East Cambridgeshire 004B,E07000009,UF1,Urban: Further from a major town or city,Urban,52.3978,0.263365,0.536
+E01018026,East Cambridgeshire 004C,E07000009,UF1,Urban: Further from a major town or city,Urban,52.3827,0.289882,17.106
+E01018027,East Cambridgeshire 003A,E07000009,UF1,Urban: Further from a major town or city,Urban,52.421,0.276982,6.764
+E01018032,East Cambridgeshire 003D,E07000009,UF1,Urban: Further from a major town or city,Urban,52.4112,0.247404,1.474
+E01018033,East Cambridgeshire 003E,E07000009,UF1,Urban: Further from a major town or city,Urban,52.4011,0.253404,0.373
+E01018034,East Cambridgeshire 007A,E07000009,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.3147,0.39301,12.031
+E01018035,East Cambridgeshire 007B,E07000009,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2865,0.445306,36.26
+E01018036,East Cambridgeshire 005A,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.3523,0.081011,17.648
+E01018037,East Cambridgeshire 005B,E07000009,RSF1,Smaller rural: Further from a major town or city,Rural,52.3364,0.142256,12.234
+E01018038,East Cambridgeshire 005C,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.3855,0.173123,14.02
+E01018039,East Cambridgeshire 005D,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.3931,0.21543,7.669
+E01018040,East Cambridgeshire 007C,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.3436,0.429893,3.917
+E01018041,East Cambridgeshire 007D,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.3552,0.395973,16.961
+E01018042,East Cambridgeshire 001A,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.4532,0.307413,0.588
+E01018043,East Cambridgeshire 001B,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.4474,0.303004,9.21
+E01018044,East Cambridgeshire 001C,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.4661,0.365378,40.57
+E01018045,East Cambridgeshire 001D,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.4848,0.286413,22.93
+E01018047,East Cambridgeshire 006A,E07000009,UF1,Urban: Further from a major town or city,Urban,52.3681,0.342979,38.947
+E01018049,East Cambridgeshire 006C,E07000009,UF1,Urban: Further from a major town or city,Urban,52.3281,0.270199,21.556
+E01018050,East Cambridgeshire 006D,E07000009,UF1,Urban: Further from a major town or city,Urban,52.3386,0.355278,2.15
+E01018051,East Cambridgeshire 006E,E07000009,UF1,Urban: Further from a major town or city,Urban,52.327,0.359681,4.398
+E01018052,East Cambridgeshire 006F,E07000009,UF1,Urban: Further from a major town or city,Urban,52.3338,0.336511,0.496
+E01018053,East Cambridgeshire 005E,E07000009,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.3586,0.193452,20.275
+E01018054,East Cambridgeshire 005F,E07000009,RLN1,Larger rural: Nearer to a major town or city,Rural,52.3362,0.223446,18.641
+E01018055,East Cambridgeshire 002D,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.3841,0.11566,3.048
+E01018056,East Cambridgeshire 002E,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.3975,0.072024,25.492
+E01018057,East Cambridgeshire 009C,E07000009,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2479,0.292766,40.911
+E01018058,Fenland 008A,E07000010,UN1,Urban: Nearer to a major town or city,Urban,52.5782,-0.0775,9.421
+E01018059,Fenland 008B,E07000010,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.5264,-0.12658,34.625
+E01018060,Fenland 008C,E07000010,RSF1,Smaller rural: Further from a major town or city,Rural,52.5443,-0.04989,44.555
+E01018061,Fenland 008D,E07000010,RLN1,Larger rural: Nearer to a major town or city,Rural,52.5648,-0.08428,3.551
+E01018062,Fenland 011A,E07000010,UF1,Urban: Further from a major town or city,Urban,52.4569,0.099271,37.238
+E01018063,Fenland 002A,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6676,0.164146,0.919
+E01018064,Fenland 006A,E07000010,UN1,Urban: Nearer to a major town or city,Urban,52.5693,-0.1445,3.823
+E01018065,Fenland 010A,E07000010,RLF1,Larger rural: Further from a major town or city,Rural,52.5008,0.038347,28.286
+E01018066,Fenland 004A,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6326,0.161522,4.86
+E01018067,Fenland 004B,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6222,0.191015,8.732
+E01018068,Fenland 004C,E07000010,RSF1,Smaller rural: Further from a major town or city,Rural,52.5783,0.15662,74.265
+E01018069,Fenland 003A,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6566,0.172061,0.63
+E01018070,Fenland 003B,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6567,0.161215,0.774
+E01018071,Fenland 003C,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6626,0.171147,0.276
+E01018072,Fenland 006B,E07000010,UN1,Urban: Nearer to a major town or city,Urban,52.5611,-0.10993,1.049
+E01018073,Fenland 002B,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6714,0.17599,0.644
+E01018074,Fenland 006C,E07000010,UN1,Urban: Nearer to a major town or city,Urban,52.5537,-0.10766,1.185
+E01018075,Fenland 006D,E07000010,UN1,Urban: Nearer to a major town or city,Urban,52.5535,-0.12068,0.149
+E01018076,Fenland 010B,E07000010,RLF1,Larger rural: Further from a major town or city,Rural,52.4946,0.180251,26.852
+E01018077,Fenland 007A,E07000010,UF1,Urban: Further from a major town or city,Urban,52.5529,0.092963,0.448
+E01018078,Fenland 007B,E07000010,UF1,Urban: Further from a major town or city,Urban,52.5467,0.130468,13.692
+E01018079,Fenland 007C,E07000010,UF1,Urban: Further from a major town or city,Urban,52.5422,0.095701,0.618
+E01018080,Fenland 007D,E07000010,UF1,Urban: Further from a major town or city,Urban,52.5542,0.098939,0.48
+E01018081,Fenland 005A,E07000010,UF1,Urban: Further from a major town or city,Urban,52.5715,0.051142,24.571
+E01018082,Fenland 005B,E07000010,UF1,Urban: Further from a major town or city,Urban,52.5557,0.083994,0.52
+E01018083,Fenland 005C,E07000010,UF1,Urban: Further from a major town or city,Urban,52.5631,0.084701,0.715
+E01018084,Fenland 005D,E07000010,UF1,Urban: Further from a major town or city,Urban,52.5653,0.095502,3.067
+E01018085,Fenland 009A,E07000010,UF1,Urban: Further from a major town or city,Urban,52.54,0.078962,1.662
+E01018086,Fenland 009B,E07000010,UF1,Urban: Further from a major town or city,Urban,52.5381,0.026154,29.631
+E01018087,Fenland 009C,E07000010,UF1,Urban: Further from a major town or city,Urban,52.5507,0.080263,0.824
+E01018088,Fenland 009D,E07000010,UF1,Urban: Further from a major town or city,Urban,52.5334,0.086773,1.167
+E01018090,Fenland 004D,E07000010,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.6556,0.021082,22.327
+E01018091,Fenland 004E,E07000010,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.6185,0.027246,23.135
+E01018092,Fenland 004F,E07000010,RLF1,Larger rural: Further from a major town or city,Rural,52.6445,0.084427,15.319
+E01018093,Fenland 003E,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6577,0.130569,8.626
+E01018094,Fenland 001A,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6826,0.132562,1.721
+E01018095,Fenland 001B,E07000010,RSF1,Smaller rural: Further from a major town or city,Rural,52.6855,0.094694,18.767
+E01018096,Fenland 001C,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6848,0.117802,5.458
+E01018097,Fenland 001D,E07000010,RSF1,Smaller rural: Further from a major town or city,Rural,52.716,0.075795,25.25
+E01018098,Fenland 006E,E07000010,UN1,Urban: Nearer to a major town or city,Urban,52.5574,-0.13625,0.591
+E01018099,Fenland 006F,E07000010,UN1,Urban: Nearer to a major town or city,Urban,52.5616,-0.16115,3.236
+E01018100,Fenland 006G,E07000010,UN1,Urban: Nearer to a major town or city,Urban,52.5581,-0.1262,0.289
+E01018101,Fenland 006H,E07000010,UN1,Urban: Nearer to a major town or city,Urban,52.5527,-0.1286,0.86
+E01018103,Fenland 003F,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6687,0.180989,0.28
+E01018104,Fenland 003G,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6615,0.178504,0.733
+E01018105,Fenland 011C,E07000010,UF1,Urban: Further from a major town or city,Urban,52.4515,0.042621,0.31
+E01018106,Fenland 011D,E07000010,UF1,Urban: Further from a major town or city,Urban,52.4411,0.034575,1.435
+E01018107,Fenland 002C,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6749,0.165558,0.314
+E01018108,Fenland 002D,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6779,0.159214,0.467
+E01018109,Fenland 002E,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6758,0.173132,0.359
+E01018110,Fenland 011E,E07000010,UF1,Urban: Further from a major town or city,Urban,52.4344,0.053953,15.7
+E01018111,Fenland 010C,E07000010,RLF1,Larger rural: Further from a major town or city,Rural,52.5077,0.119523,31.202
+E01018113,Huntingdonshire 010B,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.3632,-0.26378,17.473
+E01018115,Huntingdonshire 017A,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.297,-0.31759,13.262
+E01018116,Huntingdonshire 010D,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.314,-0.2274,3.227
+E01018117,Huntingdonshire 010E,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.3246,-0.20171,3.404
+E01018118,Huntingdonshire 010F,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.3226,-0.2572,7.618
+E01018119,Huntingdonshire 017B,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2851,-0.26591,23.573
+E01018120,Huntingdonshire 017C,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2973,-0.23833,3.977
+E01018121,Huntingdonshire 007A,E07000011,RLF1,Larger rural: Further from a major town or city,Rural,52.3322,-0.04431,10.016
+E01018122,Huntingdonshire 007B,E07000011,RLF1,Larger rural: Further from a major town or city,Rural,52.324,-0.02455,1.699
+E01018123,Huntingdonshire 007C,E07000011,RLF1,Larger rural: Further from a major town or city,Rural,52.361,0.032794,4.461
+E01018124,Huntingdonshire 007D,E07000011,RLF1,Larger rural: Further from a major town or city,Rural,52.3475,-0.01428,9.511
+E01018125,Huntingdonshire 015A,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.3536,-0.31543,38.637
+E01018126,Huntingdonshire 015B,E07000011,RSF1,Smaller rural: Further from a major town or city,Rural,52.3636,-0.42111,65.301
+E01018127,Huntingdonshire 002A,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.5157,-0.33671,28.756
+E01018128,Huntingdonshire 002B,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.5407,-0.38216,21.33
+E01018129,Huntingdonshire 016A,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2966,-0.08116,7.504
+E01018130,Huntingdonshire 016B,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.3031,-0.06234,2.787
+E01018131,Huntingdonshire 014A,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3218,-0.16377,1.38
+E01018133,Huntingdonshire 014C,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3109,-0.16748,0.258
+E01018134,Huntingdonshire 014D,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3105,-0.17142,0.397
+E01018136,Huntingdonshire 018B,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1851,-0.165,34.766
+E01018137,Huntingdonshire 017D,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2799,-0.20639,13.579
+E01018138,Huntingdonshire 012A,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3309,-0.17552,0.466
+E01018139,Huntingdonshire 009A,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3461,-0.16518,0.275
+E01018140,Huntingdonshire 009B,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3422,-0.16603,0.23
+E01018141,Huntingdonshire 009C,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3399,-0.15718,0.611
+E01018142,Huntingdonshire 009D,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3357,-0.16462,0.666
+E01018143,Huntingdonshire 008A,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3368,-0.17812,0.496
+E01018144,Huntingdonshire 008B,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3417,-0.17297,0.21
+E01018145,Huntingdonshire 008C,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3429,-0.18093,0.297
+E01018146,Huntingdonshire 008D,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3507,-0.17053,2.166
+E01018147,Huntingdonshire 008E,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3459,-0.17334,0.258
+E01018148,Huntingdonshire 012B,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3339,-0.21116,1.27
+E01018149,Huntingdonshire 012C,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3384,-0.19933,0.164
+E01018150,Huntingdonshire 012D,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3395,-0.19156,1.208
+E01018152,Huntingdonshire 015C,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2608,-0.3368,28.516
+E01018153,Huntingdonshire 015D,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.3074,-0.38862,33.215
+E01018154,Huntingdonshire 018C,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2489,-0.27325,3.012
+E01018155,Huntingdonshire 018D,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2509,-0.24673,1.481
+E01018156,Huntingdonshire 003A,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.4649,-0.0594,23.527
+E01018157,Huntingdonshire 003B,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.4773,-0.13423,37.079
+E01018158,Huntingdonshire 003C,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.4498,-0.1057,0.409
+E01018159,Huntingdonshire 003D,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.4497,-0.12449,3.613
+E01018160,Huntingdonshire 003E,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.4486,-0.11624,0.252
+E01018161,Huntingdonshire 011A,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3413,-0.08247,0.185
+E01018162,Huntingdonshire 011B,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3482,-0.06943,2.824
+E01018163,Huntingdonshire 011C,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3371,-0.06742,0.461
+E01018164,Huntingdonshire 011D,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3384,-0.07604,0.214
+E01018165,Huntingdonshire 011E,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3372,-0.0723,0.212
+E01018166,Huntingdonshire 013A,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3277,-0.06699,0.317
+E01018167,Huntingdonshire 013B,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3321,-0.06783,0.368
+E01018168,Huntingdonshire 013C,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.319,-0.06444,2.351
+E01018169,Huntingdonshire 013D,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3302,-0.08712,1.143
+E01018170,Huntingdonshire 011F,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3367,-0.08307,0.3
+E01018171,Huntingdonshire 011G,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.343,-0.08773,0.942
+E01018172,Huntingdonshire 020A,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2269,-0.27815,0.641
+E01018173,Huntingdonshire 020B,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2268,-0.29003,0.151
+E01018174,Huntingdonshire 020C,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2235,-0.28677,0.358
+E01018175,Huntingdonshire 020D,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2307,-0.28742,0.351
+E01018176,Huntingdonshire 020E,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2358,-0.28144,1.216
+E01018177,Huntingdonshire 022A,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2144,-0.28528,1.089
+E01018178,Huntingdonshire 022B,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2158,-0.29436,0.434
+E01018179,Huntingdonshire 022C,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2207,-0.29063,0.268
+E01018180,Huntingdonshire 022D,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2245,-0.2948,0.273
+E01018182,Huntingdonshire 021B,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2137,-0.26108,0.165
+E01018183,Huntingdonshire 021C,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.226,-0.25686,0.3
+E01018184,Huntingdonshire 021D,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2238,-0.26125,0.257
+E01018185,Huntingdonshire 021E,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2208,-0.26981,0.855
+E01018186,Huntingdonshire 021F,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2193,-0.26203,0.715
+E01018187,Huntingdonshire 019A,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2299,-0.26851,0.771
+E01018188,Huntingdonshire 019B,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2315,-0.24977,0.523
+E01018189,Huntingdonshire 019C,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2393,-0.25374,1.562
+E01018190,Huntingdonshire 019D,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2337,-0.26173,0.492
+E01018191,Huntingdonshire 004A,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.439,-0.2986,0.638
+E01018192,Huntingdonshire 004B,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.423,-0.31349,58.034
+E01018193,Huntingdonshire 004C,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.4408,-0.25626,4.73
+E01018194,Huntingdonshire 004D,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.4571,-0.28058,23.754
+E01018195,Huntingdonshire 004E,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.4363,-0.27839,0.477
+E01018196,Huntingdonshire 006A,E07000011,RSF1,Smaller rural: Further from a major town or city,Rural,52.3672,-0.08259,36.725
+E01018197,Huntingdonshire 006B,E07000011,RLF1,Larger rural: Further from a major town or city,Rural,52.3843,0.002725,0.197
+E01018198,Huntingdonshire 006C,E07000011,RLF1,Larger rural: Further from a major town or city,Rural,52.3792,-0.00246,2.464
+E01018199,Huntingdonshire 006D,E07000011,RSF1,Smaller rural: Further from a major town or city,Rural,52.4098,0.001421,22.47
+E01018200,Huntingdonshire 002C,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.488,-0.23458,31.183
+E01018201,Huntingdonshire 002D,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.4942,-0.29725,0.889
+E01018202,Huntingdonshire 016C,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.307,-0.12224,9.759
+E01018203,Huntingdonshire 016D,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3171,-0.0942,3.01
+E01018204,Huntingdonshire 016E,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2848,-0.11246,9.5
+E01018205,Huntingdonshire 016F,E07000011,RSF1,Smaller rural: Further from a major town or city,Rural,52.3377,-0.12843,6.583
+E01018206,Huntingdonshire 006E,E07000011,RLF1,Larger rural: Further from a major town or city,Rural,52.3721,-0.17174,30.945
+E01018207,Huntingdonshire 006F,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.429,-0.18687,38.54
+E01018208,Huntingdonshire 005A,E07000011,RLF1,Larger rural: Further from a major town or city,Rural,52.4196,-0.11771,13.097
+E01018209,Huntingdonshire 005B,E07000011,RLF1,Larger rural: Further from a major town or city,Rural,52.4229,-0.04042,30.933
+E01018210,Huntingdonshire 005C,E07000011,RLF1,Larger rural: Further from a major town or city,Rural,52.405,-0.08109,0.242
+E01018211,Huntingdonshire 005D,E07000011,RLF1,Larger rural: Further from a major town or city,Rural,52.4352,-0.10725,5.79
+E01018212,Huntingdonshire 001A,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.5372,-0.22505,1.28
+E01018213,Huntingdonshire 001B,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.5188,-0.19771,24.431
+E01018214,Huntingdonshire 001C,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.5176,-0.25561,0.574
+E01018215,Huntingdonshire 001D,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.5185,-0.25062,0.367
+E01018216,Huntingdonshire 001E,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.5094,-0.26967,4.52
+E01018217,Huntingdonshire 001F,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.5142,-0.25962,0.433
+E01018218,South Cambridgeshire 016A,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1538,0.348497,38.831
+E01018219,South Cambridgeshire 016B,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1334,0.281636,28.439
+E01018220,South Cambridgeshire 016C,E07000012,RSF1,Smaller rural: Further from a major town or city,Rural,52.0745,0.361755,30.235
+E01018221,South Cambridgeshire 022A,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2505,0.019873,0.177
+E01018222,South Cambridgeshire 022B,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2453,0.0229,1.618
+E01018223,South Cambridgeshire 022C,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2574,-0.00295,23.354
+E01018224,South Cambridgeshire 022F,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2024,0.055008,16.677
+E01018225,South Cambridgeshire 022G,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1852,0.077722,7.441
+E01018226,South Cambridgeshire 019A,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1061,-0.06176,21.811
+E01018227,South Cambridgeshire 019B,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.0805,-0.04763,1.546
+E01018228,South Cambridgeshire 019C,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.0686,-0.07298,14.523
+E01018231,South Cambridgeshire 010A,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.1905,-0.02617,20.8
+E01018232,South Cambridgeshire 010B,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.1949,0.025575,7.984
+E01018233,South Cambridgeshire 002A,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.3011,0.129054,27.227
+E01018234,South Cambridgeshire 002B,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2884,0.126976,0.384
+E01018235,South Cambridgeshire 002C,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2831,0.119687,0.471
+E01018236,South Cambridgeshire 002D,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2814,0.1088,6.376
+E01018237,South Cambridgeshire 003A,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2591,0.061275,8.819
+E01018238,South Cambridgeshire 017A,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.0731,0.145417,21.968
+E01018239,South Cambridgeshire 017B,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.0953,0.152718,2.192
+E01018240,South Cambridgeshire 014A,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1162,0.064816,7.15
+E01018241,South Cambridgeshire 018A,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.0836,0.074869,9.455
+E01018242,South Cambridgeshire 011A,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.1791,0.214406,1.049
+E01018243,South Cambridgeshire 011B,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.1868,0.199882,3.711
+E01018244,South Cambridgeshire 011C,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.1639,0.221813,16.508
+E01018245,South Cambridgeshire 013A,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.1539,-0.19419,0.831
+E01018246,South Cambridgeshire 013B,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.1564,-0.21019,5.389
+E01018247,South Cambridgeshire 013C,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1493,-0.12536,47.777
+E01018248,South Cambridgeshire 022E,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2259,0.087091,2.017
+E01018251,South Cambridgeshire 010C,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.216,0.010853,0.3
+E01018252,South Cambridgeshire 010D,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2052,0.000666,5.766
+E01018253,South Cambridgeshire 014B,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1417,0.080362,5.547
+E01018254,South Cambridgeshire 014C,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1403,0.097992,3.757
+E01018255,South Cambridgeshire 010E,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1622,0.000883,13.987
+E01018256,South Cambridgeshire 014D,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.1547,0.057545,11.804
+E01018257,South Cambridgeshire 006A,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2633,0.123152,1.405
+E01018258,South Cambridgeshire 006B,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2581,0.093045,2.15
+E01018259,South Cambridgeshire 006C,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.249,0.127276,4.882
+E01018260,South Cambridgeshire 006D,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2457,0.099591,2.409
+E01018262,South Cambridgeshire 006F,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2646,0.109175,1.966
+E01018263,South Cambridgeshire 016D,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.1067,0.258939,11.286
+E01018264,South Cambridgeshire 016E,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.1105,0.283695,3.713
+E01018265,South Cambridgeshire 016F,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.0985,0.306153,9.541
+E01018267,South Cambridgeshire 018B,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.0856,0.016722,1.603
+E01018268,South Cambridgeshire 018C,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.0532,0.050767,37.794
+E01018269,South Cambridgeshire 018D,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.0824,0.023891,0.367
+E01018270,South Cambridgeshire 018E,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1092,0.02734,8.71
+E01018271,South Cambridgeshire 018F,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.0924,-0.00405,6.125
+E01018272,South Cambridgeshire 007A,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2479,0.165155,3.995
+E01018273,South Cambridgeshire 007B,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2406,0.162397,1.594
+E01018274,South Cambridgeshire 007C,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.239,0.146425,2.517
+E01018275,South Cambridgeshire 013D,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1362,0.00054,27.822
+E01018276,South Cambridgeshire 021A,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2556,-0.11829,1.004
+E01018277,South Cambridgeshire 021B,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2547,-0.07069,32.832
+E01018278,South Cambridgeshire 021C,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2566,-0.15347,15.137
+E01018279,South Cambridgeshire 015A,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.1197,0.163196,1.222
+E01018280,South Cambridgeshire 015B,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.1321,0.157182,3.789
+E01018281,South Cambridgeshire 015C,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.1232,0.178577,0.504
+E01018282,South Cambridgeshire 015D,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.1149,0.167598,0.648
+E01018283,South Cambridgeshire 015E,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.1335,0.176333,1.506
+E01018284,South Cambridgeshire 003C,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.3084,0.000543,15.622
+E01018285,South Cambridgeshire 003D,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2959,-0.00496,0.621
+E01018286,South Cambridgeshire 011D,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2002,0.195905,4.957
+E01018287,South Cambridgeshire 011E,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.1911,0.185139,0.282
+E01018288,South Cambridgeshire 017C,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1249,0.238483,6.831
+E01018289,South Cambridgeshire 017D,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1236,0.203461,27.148
+E01018290,South Cambridgeshire 019D,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.0643,-0.11688,37.642
+E01018291,South Cambridgeshire 014E,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.1315,0.121706,9.384
+E01018292,South Cambridgeshire 012A,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.1598,0.121296,6.444
+E01018293,South Cambridgeshire 012B,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.1482,0.135124,0.994
+E01018294,South Cambridgeshire 012C,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.1558,0.13679,1.378
+E01018295,South Cambridgeshire 012D,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.1521,0.170628,7.2
+E01018296,South Cambridgeshire 011F,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1887,0.260431,19.633
+E01018297,South Cambridgeshire 007D,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2411,0.209981,20.212
+E01018298,South Cambridgeshire 004A,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2932,0.210177,20.536
+E01018299,South Cambridgeshire 004B,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2691,0.186881,0.856
+E01018300,South Cambridgeshire 004C,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.273,0.165539,11.025
+E01018301,South Cambridgeshire 004D,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2666,0.19533,0.508
+E01018302,South Cambridgeshire 017E,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1057,0.119529,14.658
+E01018303,South Cambridgeshire 017F,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.1139,0.149131,3.18
+E01018304,South Cambridgeshire 001A,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.3297,0.072041,14.366
+E01018305,South Cambridgeshire 001B,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.3106,0.013364,1.254
+E01018306,South Cambridgeshire 001C,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.3295,0.023249,13.783
+E01018307,South Cambridgeshire 001D,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.3042,0.062798,4.266
+E01032611,East Cambridgeshire 011D,E07000009,UN1,Urban: Nearer to a major town or city,Urban,52.2358,0.45094,10.031
+E01032792,Cambridge 003F,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2143,0.140945,0.167
+E01032794,Cambridge 014D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1866,0.11511,2.002
+E01032802,Cambridge 003G,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2179,0.140417,0.257
+E01033111,Fenland 003H,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6422,0.140074,4.791
+E01033112,Fenland 003I,E07000010,UF1,Urban: Further from a major town or city,Urban,52.6637,0.158408,0.32
+E01033113,South Cambridgeshire 020A,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2202,-0.06261,0.432
+E01033114,South Cambridgeshire 020B,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2197,-0.07146,0.714
+E01033115,South Cambridgeshire 020C,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2116,-0.0736,0.443
+E01033116,South Cambridgeshire 021D,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.1897,-0.06713,14.338
+E01033117,South Cambridgeshire 020D,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2223,-0.08768,2.116
+E01033118,South Cambridgeshire 021E,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2143,-0.13363,21.033
+E01033120,South Cambridgeshire 006G,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2347,0.10344,1.334
+E01033121,South Cambridgeshire 006H,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.234,0.120878,0.297
+E01033425,East Cambridgeshire 004F,E07000009,UF1,Urban: Further from a major town or city,Urban,52.4013,0.241834,0.699
+E01033426,East Cambridgeshire 003F,E07000009,UF1,Urban: Further from a major town or city,Urban,52.4102,0.2635,1.162
+E01033427,East Cambridgeshire 006G,E07000009,UF1,Urban: Further from a major town or city,Urban,52.344,0.321151,0.47
+E01033429,East Cambridgeshire 006H,E07000009,UF1,Urban: Further from a major town or city,Urban,52.3458,0.335486,0.534
+E01033430,East Cambridgeshire 003G,E07000009,UF1,Urban: Further from a major town or city,Urban,52.4064,0.271746,0.209
+E01034435,Huntingdonshire 010H,E07000011,RLN1,Larger rural: Nearer to a major town or city,Rural,52.3725,-0.24696,2.58
+E01034436,Huntingdonshire 010I,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.3579,-0.2162,18.542
+E01034437,Huntingdonshire 012F,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3326,-0.18848,0.15
+E01034438,Huntingdonshire 012G,E07000011,UF1,Urban: Further from a major town or city,Urban,52.3319,-0.19924,1.332
+E01034439,Huntingdonshire 014E,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.3294,-0.16964,1.075
+E01034440,Huntingdonshire 014F,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2949,-0.17436,17.236
+E01034441,Huntingdonshire 018E,E07000011,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2455,-0.1932,18.201
+E01034442,Huntingdonshire 018F,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2308,-0.2441,0.256
+E01034443,Huntingdonshire 018G,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2207,-0.22583,19.368
+E01034444,Huntingdonshire 021G,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.2126,-0.26598,0.282
+E01034445,Huntingdonshire 021H,E07000011,UN1,Urban: Nearer to a major town or city,Urban,52.212,-0.27431,0.387
+E01035511,Cambridge 005E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2224,0.099417,0.361
+E01035512,Cambridge 005F,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2188,0.08635,0.057
+E01035513,Cambridge 005G,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2175,0.096811,1.62
+E01035514,Cambridge 005H,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2121,0.109351,0.846
+E01035515,Cambridge 007H,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2092,0.122901,0.577
+E01035516,Cambridge 007I,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.2026,0.099259,3.887
+E01035517,Cambridge 007J,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.202,0.123111,0.665
+E01035518,Cambridge 010F,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1922,0.139426,0.421
+E01035519,Cambridge 010G,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1901,0.143174,0.196
+E01035520,Cambridge 013F,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1821,0.137553,0.649
+E01035521,Cambridge 013G,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1768,0.146543,0.371
+E01035522,Cambridge 014B,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.192,0.133448,0.19
+E01035523,Cambridge 014C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1899,0.129894,0.288
+E01035524,Cambridge 015A,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1768,0.124339,0.445
+E01035525,Cambridge 015B,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1774,0.118024,0.299
+E01035526,Cambridge 015C,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1764,0.106988,1.615
+E01035527,Cambridge 015D,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1711,0.126365,0.653
+E01035528,Cambridge 015E,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1716,0.116884,0.209
+E01035529,Cambridge 015F,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1669,0.120563,0.167
+E01035530,Cambridge 015G,E07000008,UN1,Urban: Nearer to a major town or city,Urban,52.1646,0.112281,0.869
+E01035531,East Cambridgeshire 001F,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.4572,0.298426,0.188
+E01035532,East Cambridgeshire 001G,E07000009,RLF1,Larger rural: Further from a major town or city,Rural,52.4556,0.292278,1.085
+E01035533,East Cambridgeshire 003H,E07000009,UF1,Urban: Further from a major town or city,Urban,52.4085,0.28216,0.299
+E01035534,East Cambridgeshire 003I,E07000009,UF1,Urban: Further from a major town or city,Urban,52.4051,0.276337,0.323
+E01035535,East Cambridgeshire 004H,E07000009,UF1,Urban: Further from a major town or city,Urban,52.3867,0.23627,4.578
+E01035536,Fenland 011F,E07000010,UF1,Urban: Further from a major town or city,Urban,52.4607,0.047638,0.326
+E01035537,Fenland 011G,E07000010,UF1,Urban: Further from a major town or city,Urban,52.4589,0.030067,6.695
+E01035555,South Cambridgeshire 003E,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2905,0.047012,2.922
+E01035556,South Cambridgeshire 003F,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.2852,0.040581,0.253
+E01035557,South Cambridgeshire 003G,E07000012,RLN1,Larger rural: Nearer to a major town or city,Rural,52.285,0.048567,0.31
+E01035558,South Cambridgeshire 003H,E07000012,RSN1,Smaller rural: Nearer to a major town or city,Rural,52.2742,0.045398,7.698
+E01035559,South Cambridgeshire 020F,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2169,-0.05943,0.357
+E01035560,South Cambridgeshire 020G,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2162,-0.03547,2.304
+E01035561,South Cambridgeshire 022D,E07000012,UN1,Urban: Nearer to a major town or city,Urban,52.2387,0.067378,5.41

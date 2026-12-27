@@ -1,0 +1,10 @@
+indicator_id,indicator_short,indicator_name,polarity
+22401,Falls admissions 65+ (per 100k),Emergency hospital admissions due to falls in people aged 65 and over,-1
+41401,Hip fractures 65+ (per 100k),Hip fractures in people aged 65 and over,-1
+90280,ASC users with as much social contact as they like (%),Social Isolation: percentage of adult social care users who have as much social contact as they would like,1
+90362,Healthy life expectancy - female (yrs),Healthy life expectancy at birth,1
+90366,Life expectancy at birth - female (yrs),Life expectancy at birth,1
+90638,Carers with as much social contact as they like (%),Social Isolation: percentage of adult carers who have as much social contact as they would like,1
+92949,Dementia diagnosis rate 65+ (%),Estimated dementia diagnosis rate (aged 65 and older),1
+93701,Children in absolute low income families (%),Children in absolute low income families (under 16s),-1
+93759,Households in fuel poverty (%),"Fuel poverty (low income, low energy efficiency methodology)",-1

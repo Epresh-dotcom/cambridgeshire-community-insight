@@ -1,0 +1,21 @@
+dataset,check,status,detail
+IoD 2025 / Boundaries,Same set of LSOAs in deprivation file and boundary file,Pass,"IoD: 395, boundaries: 395, mismatched: 0"
+Census TS007A,LSOA coverage matches IoD 2025,Pass,"395 LSOAs, 0 mismatched"
+Census TS003,LSOA coverage matches IoD 2025,Pass,"395 LSOAs, 0 mismatched"
+Census TS021,LSOA coverage matches IoD 2025,Pass,"395 LSOAs, 0 mismatched"
+Census TS037,LSOA coverage matches IoD 2025,Pass,"395 LSOAs, 0 mismatched"
+Census TS038,LSOA coverage matches IoD 2025,Pass,"395 LSOAs, 0 mismatched"
+Census TS045,LSOA coverage matches IoD 2025,Pass,"395 LSOAs, 0 mismatched"
+Census TS054,LSOA coverage matches IoD 2025,Pass,"395 LSOAs, 0 mismatched"
+LSOA profile,No duplicate LSOA codes,Pass,0 duplicates
+LSOA profile,No missing values after joins,Pass,0 missing cells
+Census TS037,Health categories sum to table total,Pass,max difference 0
+Census households,Household totals consistent across TS003/TS045/TS054,Review,361 LSOAs differ (max 9); expected small differences from ONS cell-key perturbation
+IoD vs Census,Mid-2022 IoD denominators within 10% of Census 2021 population,Review,"9 LSOAs differ by >10% (largest 30%): Cambridge 008D, East Cambridgeshire 006A, South Cambridgeshire 014D, South Cambridgeshire 017D, Huntingdonshire 010H, Huntingdonshire 014F..."
+LSOA profile,All percentages within 0-100,Pass,0 out-of-range values
+LSOA profile,All deciles within 1-10,Pass,11 decile columns checked
+ONS mid-year estimates,Districts sum to county total (all years and age groups),Pass,max difference 0
+Fingertips,Cambridgeshire has a value for every benchmark indicator,Pass,missing: none
+Fingertips,Latest data no more than 3 years old,Pass,stale indicators: none
+Fingertips,Indicators with mixed 1-year/3-year periods are filtered to one period type,Pass,mixed-period indicators: ['Life expectancy at birth - female (yrs)']
+Fingertips,All peer-group authorities present in indicator data,Pass,absent: none

@@ -1,0 +1,65 @@
+period,population_basis,scenario,population_65_plus,rate_per_100k,falls_admissions,avoided_vs_no_change
+2025/26,Linear trend (this analysis),No change in rate,138149,2248.9,3107,0
+2026/27,Linear trend (this analysis),No change in rate,139373,2248.9,3134,0
+2027/28,Linear trend (this analysis),No change in rate,141591,2248.9,3184,0
+2028/29,Linear trend (this analysis),No change in rate,143810,2248.9,3234,0
+2029/30,Linear trend (this analysis),No change in rate,146029,2248.9,3284,0
+2030/31,Linear trend (this analysis),No change in rate,148248,2248.9,3334,0
+2031/32,Linear trend (this analysis),No change in rate,150466,2248.9,3384,0
+2032/33,Linear trend (this analysis),No change in rate,152685,2248.9,3434,0
+2025/26,Linear trend (this analysis),5% lower rate,138149,2248.9,3107,0
+2026/27,Linear trend (this analysis),5% lower rate,139373,2232.9,3112,22
+2027/28,Linear trend (this analysis),5% lower rate,141591,2216.8,3139,45
+2028/29,Linear trend (this analysis),5% lower rate,143810,2200.8,3165,69
+2029/30,Linear trend (this analysis),5% lower rate,146029,2184.7,3190,94
+2030/31,Linear trend (this analysis),5% lower rate,148248,2168.6,3215,119
+2031/32,Linear trend (this analysis),5% lower rate,150466,2152.6,3239,145
+2032/33,Linear trend (this analysis),5% lower rate,152685,2136.5,3262,172
+2025/26,Linear trend (this analysis),10% lower rate,138149,2248.9,3107,0
+2026/27,Linear trend (this analysis),10% lower rate,139373,2216.8,3090,44
+2027/28,Linear trend (this analysis),10% lower rate,141591,2184.7,3093,91
+2028/29,Linear trend (this analysis),10% lower rate,143810,2152.6,3096,138
+2029/30,Linear trend (this analysis),10% lower rate,146029,2120.4,3096,188
+2030/31,Linear trend (this analysis),10% lower rate,148248,2088.3,3096,238
+2031/32,Linear trend (this analysis),10% lower rate,150466,2056.2,3094,290
+2032/33,Linear trend (this analysis),10% lower rate,152685,2024.0,3090,344
+2025/26,Linear trend (this analysis),15% lower rate,138149,2248.9,3107,0
+2026/27,Linear trend (this analysis),15% lower rate,139373,2200.8,3067,67
+2027/28,Linear trend (this analysis),15% lower rate,141591,2152.6,3048,136
+2028/29,Linear trend (this analysis),15% lower rate,143810,2104.4,3026,208
+2029/30,Linear trend (this analysis),15% lower rate,146029,2056.2,3003,281
+2030/31,Linear trend (this analysis),15% lower rate,148248,2008.0,2977,357
+2031/32,Linear trend (this analysis),15% lower rate,150466,1959.8,2949,435
+2032/33,Linear trend (this analysis),15% lower rate,152685,1911.6,2919,515
+2025/26,ONS 2022-based projection,No change in rate,137820,2248.9,3099,0
+2026/27,ONS 2022-based projection,No change in rate,140695,2248.9,3164,0
+2027/28,ONS 2022-based projection,No change in rate,143829,2248.9,3235,0
+2028/29,ONS 2022-based projection,No change in rate,147129,2248.9,3309,0
+2029/30,ONS 2022-based projection,No change in rate,150469,2248.9,3384,0
+2030/31,ONS 2022-based projection,No change in rate,153804,2248.9,3459,0
+2031/32,ONS 2022-based projection,No change in rate,156977,2248.9,3530,0
+2032/33,ONS 2022-based projection,No change in rate,160108,2248.9,3601,0
+2025/26,ONS 2022-based projection,5% lower rate,137820,2248.9,3099,0
+2026/27,ONS 2022-based projection,5% lower rate,140695,2232.9,3142,22
+2027/28,ONS 2022-based projection,5% lower rate,143829,2216.8,3188,47
+2028/29,ONS 2022-based projection,5% lower rate,147129,2200.8,3238,71
+2029/30,ONS 2022-based projection,5% lower rate,150469,2184.7,3287,97
+2030/31,ONS 2022-based projection,5% lower rate,153804,2168.6,3335,124
+2031/32,ONS 2022-based projection,5% lower rate,156977,2152.6,3379,151
+2032/33,ONS 2022-based projection,5% lower rate,160108,2136.5,3421,180
+2025/26,ONS 2022-based projection,10% lower rate,137820,2248.9,3099,0
+2026/27,ONS 2022-based projection,10% lower rate,140695,2216.8,3119,45
+2027/28,ONS 2022-based projection,10% lower rate,143829,2184.7,3142,93
+2028/29,ONS 2022-based projection,10% lower rate,147129,2152.6,3167,142
+2029/30,ONS 2022-based projection,10% lower rate,150469,2120.4,3191,193
+2030/31,ONS 2022-based projection,10% lower rate,153804,2088.3,3212,247
+2031/32,ONS 2022-based projection,10% lower rate,156977,2056.2,3228,302
+2032/33,ONS 2022-based projection,10% lower rate,160108,2024.0,3241,360
+2025/26,ONS 2022-based projection,15% lower rate,137820,2248.9,3099,0
+2026/27,ONS 2022-based projection,15% lower rate,140695,2200.8,3096,68
+2027/28,ONS 2022-based projection,15% lower rate,143829,2152.6,3096,139
+2028/29,ONS 2022-based projection,15% lower rate,147129,2104.4,3096,213
+2029/30,ONS 2022-based projection,15% lower rate,150469,2056.2,3094,290
+2030/31,ONS 2022-based projection,15% lower rate,153804,2008.0,3088,371
+2031/32,ONS 2022-based projection,15% lower rate,156977,1959.8,3076,454
+2032/33,ONS 2022-based projection,15% lower rate,160108,1911.6,3061,540

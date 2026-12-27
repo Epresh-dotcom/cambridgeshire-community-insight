@@ -1,0 +1,14 @@
+metric,Cambridge,East Cambridgeshire,Fenland,Huntingdonshire,South Cambridgeshire,Cambridgeshire
+Population (Census 2021),Context,Context,Context,Context,Context,Context
+% aged 65+,Context,Context,Context,Context,Context,Context
+% aged 85+,Context,Context,Context,Context,Context,Context
+IMD 2025 score (pop-weighted),Better,Similar,Worse,Better,Better,Context
+% pop in England's most deprived 20%,Better,Better,Worse,Better,Better,Context
+% older people income deprived (IDAOPI),Worse,Similar,Worse,Better,Better,Context
+% children income deprived (IDACI),Similar,Better,Worse,Similar,Better,Context
+% households: person 66+ living alone,Better,Similar,Worse,Similar,Similar,Context
+% households with no car/van,Worse,Better,Similar,Better,Better,Context
+% bad/very bad health,Better,Similar,Worse,Similar,Better,Context
+% disabled (Equality Act),Similar,Similar,Worse,Similar,Similar,Context
+% population in rural areas,Context,Context,Context,Context,Context,Context
+LSOAs in county's most vulnerable 20% (OPVI),Context,Context,Context,Context,Context,Context

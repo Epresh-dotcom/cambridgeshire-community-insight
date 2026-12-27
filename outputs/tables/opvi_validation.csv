@@ -1,0 +1,4 @@
+outcome,period,msoas,spearman_rho_opvi,rho_95ci,spearman_rho_imd_only,mean_most_vulnerable_quintile,mean_least_vulnerable_quintile
+Hip fracture admissions 65+ (SAR),2016/17 - 20/21,73,0.36,0.12 to 0.55,0.26,108.0,82.9
+"Emergency admissions, all causes (SAR)",2016/17 - 20/21,73,0.61,0.43 to 0.74,0.67,104.9,73.5
+"Deaths, all causes (SMR)",2019 - 23,76,0.58,0.39 to 0.72,0.6,103.3,77.0

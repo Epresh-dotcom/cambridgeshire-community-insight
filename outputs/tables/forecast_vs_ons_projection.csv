@@ -1,0 +1,13 @@
+area_name,age_group,ons_projection_2025,ons_estimate_2025,ons_projection_error_2025_pct,trend_forecast_2032,trend_95pct_interval_2032,ons_projection_2032,trend_vs_ons_pct
+Cambridge,Aged 65+,18019,17732,1.62,19295,"19,026 to 19,564",21089,-8.5
+Cambridge,Aged 85+,2678,2598,3.08,2439,"2,191 to 2,688",3511,-30.5
+East Cambridgeshire,Aged 65+,20085,20311,-1.11,22506,"21,876 to 23,136",23776,-5.3
+East Cambridgeshire,Aged 85+,2794,2756,1.38,3132,"3,023 to 3,242",3866,-19.0
+Fenland,Aged 65+,25135,24903,0.93,27155,"26,968 to 27,342",29105,-6.7
+Fenland,Aged 85+,3376,3350,0.78,3654,"3,507 to 3,801",4522,-19.2
+Huntingdonshire,Aged 65+,39902,40212,-0.77,44616,"43,855 to 45,376",46232,-3.5
+Huntingdonshire,Aged 85+,5193,5121,1.41,5765,"5,387 to 6,142",7506,-23.2
+South Cambridgeshire,Aged 65+,34679,34991,-0.89,39114,"38,412 to 39,815",39906,-2.0
+South Cambridgeshire,Aged 85+,5171,5235,-1.22,6017,"5,723 to 6,310",7199,-16.4
+Cambridgeshire,Aged 65+,137820,138149,-0.24,152685,"150,575 to 154,796",160108,-4.6
+Cambridgeshire,Aged 85+,19212,19060,0.8,21007,"19,976 to 22,037",26604,-21.0
