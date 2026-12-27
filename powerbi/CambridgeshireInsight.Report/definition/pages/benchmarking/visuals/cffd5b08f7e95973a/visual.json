@@ -1,0 +1,127 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "cffd5b08f7e95973a",
+  "position": {
+    "x": 540,
+    "y": 80,
+    "z": 3000,
+    "height": 300,
+    "width": 720,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_benchmark"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "fact_benchmark.period",
+              "nativeQueryRef": "period"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_benchmark"
+                    }
+                  },
+                  "Property": "Cambs Value"
+                }
+              },
+              "queryRef": "fact_benchmark.Cambs Value",
+              "nativeQueryRef": "Cambs Value",
+              "displayName": "Cambridgeshire"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_benchmark"
+                    }
+                  },
+                  "Property": "England Value"
+                }
+              },
+              "queryRef": "fact_benchmark.England Value",
+              "nativeQueryRef": "England Value",
+              "displayName": "England"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_benchmark"
+                    }
+                  },
+                  "Property": "Peer Median Value"
+                }
+              },
+              "queryRef": "fact_benchmark.Peer Median Value",
+              "nativeQueryRef": "Peer Median Value",
+              "displayName": "Peer median"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Trend: Cambridgeshire, England and peer median'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#003B5C'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

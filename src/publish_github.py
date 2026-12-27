@@ -16,7 +16,7 @@ import config as C
 OWNER = "Epresh-dotcom"
 REPO = "cambridgeshire-community-insight"
 DESCRIPTION = "Local government analytics portfolio: deprivation, ageing and adult social care demand in Cambridgeshire"
-EXCLUDE_DIRS = {"__pycache__", ".pytest_cache", "raw", "dist", "site", ".venv", ".git"}
+EXCLUDE_DIRS = {"__pycache__", ".pytest_cache", "raw", "dist", "site", ".venv", ".git", ".pbi"}
 API = "https://api.github.com"
 
 

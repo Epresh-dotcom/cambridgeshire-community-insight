@@ -7,7 +7,7 @@ from pathlib import Path
 import config as C
 
 NAME = "Cambridgeshire-Community-Insight-Portfolio"
-EXCLUDE_DIRS = {"__pycache__", ".pytest_cache", "raw", "dist", "site", ".venv", ".git"}
+EXCLUDE_DIRS = {"__pycache__", ".pytest_cache", "raw", "dist", "site", ".venv", ".git", ".pbi"}
 
 
 def build(dest_dir=C.ROOT / "dist"):

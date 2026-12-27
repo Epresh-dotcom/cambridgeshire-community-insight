@@ -1,86 +1,85 @@
-# Power BI build guide
+# Power BI dashboard
 
-The pipeline exports a star schema to `data/processed/powerbi/*.csv`, and the same tables are in
-`data/processed/cambs_insight.sqlite`. This guide rebuilds the dashboard in Power BI Desktop.
+A native Power BI report built on the same processed data as the HTML dashboard. It's stored as a
+[Power BI Project](https://learn.microsoft.com/power-bi/developer/projects/projects-overview) (PBIP): the semantic model
+is in TMDL and the report is in PBIR, so every table, relationship, measure and visual is readable plain text that can
+be reviewed and version-controlled. `build_pbip.py` generates the whole project from code.
 
-## 1. Load the data
+| File | What it is |
+|---|---|
+| `CambridgeshireInsight.pbix` | Single-file report with the data embedded. Opens in Power BI Desktop with no setup |
+| `CambridgeshireInsight.pbip` | Power BI Project. Open this to inspect or edit the model and report as source |
+| `CambridgeshireInsight.SemanticModel/` | TMDL model: 11 tables, 3 relationships, 29 DAX measures, Power Query (M) for each table |
+| `CambridgeshireInsight.Report/` | PBIR report: 5 pages, 30 visuals, custom theme |
+| `measures.dax` | Every DAX measure in one file, generated from the model definition |
+| `build_pbip.py` | Generator for the project above |
 
-Choose **Get data, Text/CSV** and load every file in `data/processed/powerbi/` except `fact_lsoa_long.csv`, which is
-only needed for unpivoted visuals. In Power Query:
+## Open it
 
-- Set `lsoa_code`, `lad_code`, `area_code` and `indicator_id` to **Text**.
-- Set `period_sort` to **Whole number**.
-- Set `value`, `lci95`, `uci95` and all `pct_*` and `*_score` columns to **Decimal number**.
+- **Quickest:** open `CambridgeshireInsight.pbix` in [Power BI Desktop](https://aka.ms/pbidesktop) (free, Windows).
+- **From source:** run `py run_all.py`, then `py powerbi/build_pbip.py`, which points the `ProjectFolder` parameter at
+  your copy of the repository. Open `CambridgeshireInsight.pbip` and select **Refresh**.
 
-## 2. Model
+## Report pages
+
+| Page | What it shows |
+|---|---|
+| Overview | Residents, share aged 65+, LSOAs in England's most deprived 20%, LSOAs in the county's most vulnerable 20%; population-weighted IMD score and vulnerable neighbourhoods by district. District slicer |
+| Neighbourhoods | LSOA centroid map coloured by vulnerability quintile; priority table of neighbourhoods ranked by the Older People Vulnerability Index (OPVI); validation of the index against independent outcomes. District and urban/rural slicers |
+| Benchmarking | Indicator slicer driving a latest-value bar chart across Cambridgeshire, the 15 other councils in its adult social care peer group, and England, and a trend line chart against England and the peer median; summary table of every indicator with period, peer rank and significance against England |
+| Forecast and demand | Population to 2032 under four scenarios (ONS 2022-based projection, linear trend, slowest and fastest 5-year growth since 2011); actual falls admissions 65+; projected admissions under 0%, 5%, 10% and 15% prevention scenarios on either population basis |
+| Data quality | Records checked, % passing each of 12 rules, and a rule-by-team matrix that shows problems hidden by the county average |
+
+## Model
 
 ```
-dim_district (lad_code) 1 ──── * dim_lsoa (lad_code)
-dim_lsoa (lsoa_code)    1 ──── 1 fact_lsoa_profile (lsoa_code)
+dim_district (lad_code)      1 ──── * dim_lsoa (lad_code)
+dim_lsoa (lsoa_code)         1 ──── 1 fact_lsoa_profile (lsoa_code)
 dim_indicator (indicator_id) 1 ──── * fact_benchmark (indicator_id)
-fact_population          (standalone: filter on area_code / age_group)
+population_scenarios, falls_scenarios, falls_history, dq_rules, dq_by_team, index_validation (standalone)
 ```
 
-- Mark the relationships as single direction, from dimension to fact.
-- Hide the key columns on the fact tables.
-- Set `dim_lsoa[lat]` and `dim_lsoa[lon]` to the Latitude and Longitude data categories.
+Relationships filter one way, from dimension to fact. Power Query removes the county row from `dim_district`, adds a
+readable `opvi_band` label, keeps only actual (not projected) falls history and unpivots the team-level data quality
+table. `fact_benchmark[period]` sorts by `period_sort`, so financial years and rolling periods appear in time order.
 
-## 3. DAX measures
+## Key measures
 
-All measures are in [`measures.dax`](measures.dax). The most important ones:
+The benchmarking measures find the latest period for each indicator, then compare Cambridgeshire with England and its
+peers in that period:
 
 ```DAX
-Population = SUM ( fact_lsoa_profile[census_pop_2021] )
-
-Pop 65+ = SUM ( fact_lsoa_profile[pop_65_plus] )
-
-% Aged 65+ = DIVIDE ( [Pop 65+], [Population] )
-
-IMD Score (pop-weighted) =
-DIVIDE (
-    SUMX ( fact_lsoa_profile, fact_lsoa_profile[imd_score] * fact_lsoa_profile[census_pop_2021] ),
-    [Population]
+Latest Period =
+CALCULATE (
+    MAX ( fact_benchmark[period_sort] ),
+    REMOVEFILTERS ( fact_benchmark[area_name], fact_benchmark[area_code], fact_benchmark[period], fact_benchmark[period_sort] ),
+    fact_benchmark[area_role] = "Cambridgeshire"
 )
 
-LSOAs in Most Deprived 20% =
-CALCULATE ( COUNTROWS ( fact_lsoa_profile ), fact_lsoa_profile[nat_most_deprived_20pct] = 1 )
-
-Cambs Latest Value =
-VAR LatestPeriod =
-    CALCULATE ( MAX ( fact_benchmark[period_sort] ), fact_benchmark[area_role] = "Cambridgeshire" )
-RETURN
-    CALCULATE (
-        AVERAGE ( fact_benchmark[value] ),
-        fact_benchmark[area_role] = "Cambridgeshire",
-        fact_benchmark[period_sort] = LatestPeriod
-    )
-
 Rank in Peer Group =
-VAR LatestPeriod = MAX ( fact_benchmark[period_sort] )
-VAR Polarity = SELECTEDVALUE ( dim_indicator[polarity] )
-RETURN
-    RANKX (
-        FILTER ( ALL ( fact_benchmark[area_name], fact_benchmark[area_role] ),
-                 fact_benchmark[area_role] <> "England" ),
-        CALCULATE ( AVERAGE ( fact_benchmark[value] ), fact_benchmark[period_sort] = LatestPeriod ) * Polarity,
-        ,
-        DESC
-    )
+VAR P = [Latest Period]
+VAR Pol = SELECTEDVALUE ( dim_indicator[polarity] )
+VAR Mine = [Cambs Latest Value]
+VAR Areas = CALCULATETABLE ( VALUES ( fact_benchmark[area_code] ), fact_benchmark[area_role] <> "England", fact_benchmark[period_sort] = P )
+VAR Better = COUNTROWS ( FILTER ( Areas,
+    CALCULATE ( AVERAGE ( fact_benchmark[value] ), fact_benchmark[period_sort] = P ) * Pol > Mine * Pol ) )
+RETURN IF ( NOT ISBLANK ( Mine ), FORMAT ( Better + 1, "0" ) & " of " & FORMAT ( COUNTROWS ( Areas ), "0" ) )
 ```
 
-## 4. Report pages
+`Latest Period` removes only the area and period filters. Clearing the whole table with `ALLEXCEPT` would also clear
+the filter from `dim_indicator`, because the fact table's expanded table includes the dimension, and every indicator
+would then pick up the most recent period of any indicator. `Pol` (polarity) flips the comparison so that rank 1 is
+always the best performer, whether a high or a low value is better.
 
-| Page | Visuals |
-|---|---|
-| Overview | KPI cards (Population, % Aged 65+, LSOAs in Most Deprived 20%, Falls rank), district slicer |
-| Deprivation map | **Shape map** or **Azure Maps** filled map using the LSOA boundaries (convert `data/raw/lsoa2021_boundaries_cambs.geojson` to TopoJSON at [mapshaper.org](https://mapshaper.org)), coloured by `imd_decile` |
-| Older people | Map coloured by `opvi_score`, plus a table of the top 20 LSOAs with conditional formatting |
-| District scorecard | Matrix of district by measure, with background conditional formatting from a `vs county` measure |
-| Benchmarking | Bar chart of `fact_benchmark` for the latest period, with an indicator slicer, Cambridgeshire highlighted, and an England constant line |
-| Trends | Line chart of Cambridgeshire against England against the peer median, by `period` |
-| Data quality | Import `outputs/dq_lob_scorecard.csv` and `outputs/dq_lob_by_team.csv` and show them as a matrix with RAG formatting |
+## Checks
 
-## 5. Governance
+- Every generated file validates against Microsoft's published PBIP JSON schemas.
+- Measures were queried with DAX against the model in Power BI Desktop and match the Python pipeline: 678,845
+  residents, 18.6% aged 65+, 10 LSOAs in England's most deprived 20%, 79 in the county's most vulnerable 20%,
+  Fenland's population-weighted IMD score of 26.1, falls admissions 65+ ranked 14 of 16 and significantly worse than
+  England, and 160,108 residents aged 65+ in 2032 under the ONS projection.
+
+## Governance
 
 - **Row-level security:** add a `user_district` table (`email`, `lad_code`) related to `dim_district`. Create a role
   `District Manager` with the table filter `user_district[email] = USERPRINCIPALNAME()`, so each manager only sees
@@ -88,3 +87,10 @@ RETURN
 - **Refresh:** schedule `py run_all.py --refresh` before the dataset refresh, through a gateway or a pipeline.
 - **Disclosure control:** suppress any service count below 5 at LSOA level before publishing (see
   `docs/data_protection.md`).
+
+## Limitations
+
+- The neighbourhood map plots LSOA centroids on a scatter chart, so it works offline and without map visuals being
+  enabled by an administrator. A filled map would need the boundaries in `data/raw/lsoa2021_boundaries_cambs.geojson`
+  converted to TopoJSON for the Shape map visual, or Azure Maps.
+- The data quality pages use a synthetic line-of-business extract, as described in the main README.

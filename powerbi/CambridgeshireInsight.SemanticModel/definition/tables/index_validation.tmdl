@@ -1,0 +1,83 @@
+table index_validation
+	lineageTag: 9a07fb9a-727d-5d53-8557-70f76f4cc825
+
+	column outcome
+		dataType: string
+		lineageTag: f35de612-43db-5c84-8def-9b712f118dd6
+		summarizeBy: none
+		sourceColumn: outcome
+
+		annotation SummarizationSetBy = Automatic
+
+	column period
+		dataType: string
+		lineageTag: c50e080d-8f71-5625-812b-ce57d1ae9fc6
+		summarizeBy: none
+		sourceColumn: period
+
+		annotation SummarizationSetBy = Automatic
+
+	column msoas
+		dataType: int64
+		formatString: 0
+		lineageTag: c3a89541-8d4f-5ba0-81e5-caf6a8c3498e
+		summarizeBy: none
+		sourceColumn: msoas
+
+		annotation SummarizationSetBy = Automatic
+
+	column spearman_rho_opvi
+		dataType: double
+		formatString: 0.0
+		lineageTag: 1c7dfe5b-0e6e-5d07-9981-4e0b35fdec68
+		summarizeBy: none
+		sourceColumn: spearman_rho_opvi
+
+		annotation SummarizationSetBy = Automatic
+
+	column rho_95ci
+		dataType: string
+		lineageTag: 0afd886e-a62e-5abf-9c3c-dfd14811616a
+		summarizeBy: none
+		sourceColumn: rho_95ci
+
+		annotation SummarizationSetBy = Automatic
+
+	column spearman_rho_imd_only
+		dataType: double
+		formatString: 0.0
+		lineageTag: e701210d-b4a4-5490-9696-2855c6fa2ff4
+		summarizeBy: none
+		sourceColumn: spearman_rho_imd_only
+
+		annotation SummarizationSetBy = Automatic
+
+	column mean_most_vulnerable_quintile
+		dataType: double
+		formatString: 0.0
+		lineageTag: 8a496c37-7e90-572f-b899-751d3575e786
+		summarizeBy: none
+		sourceColumn: mean_most_vulnerable_quintile
+
+		annotation SummarizationSetBy = Automatic
+
+	column mean_least_vulnerable_quintile
+		dataType: double
+		formatString: 0.0
+		lineageTag: 3ab3ef30-e423-5ecd-8402-6a8754df15fb
+		summarizeBy: none
+		sourceColumn: mean_least_vulnerable_quintile
+
+		annotation SummarizationSetBy = Automatic
+
+	partition index_validation = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "outputs\tables\opvi_validation.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"outcome", type text}, {"period", type text}, {"msoas", Int64.Type}, {"spearman_rho_opvi", type number}, {"rho_95ci", type text}, {"spearman_rho_imd_only", type number}, {"mean_most_vulnerable_quintile", type number}, {"mean_least_vulnerable_quintile", type number}}, "en-GB")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

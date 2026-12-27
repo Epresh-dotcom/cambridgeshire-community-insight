@@ -1,0 +1,60 @@
+table dq_by_team
+	lineageTag: ec5ec465-6046-59c3-97c0-b6fcc886a7d9
+
+	measure 'Team % Passing' = AVERAGE ( dq_by_team[pct_passing] )
+		formatString: 0.0
+		lineageTag: c90c6fe4-3398-5030-bbee-d52ccfb39d1e
+
+	column dimension
+		dataType: string
+		lineageTag: 4923533f-6841-574a-97e0-9083aee02ea9
+		summarizeBy: none
+		sourceColumn: dimension
+
+		annotation SummarizationSetBy = Automatic
+
+	column field
+		dataType: string
+		lineageTag: 8649ab05-21b6-52ae-901a-50fff157698d
+		summarizeBy: none
+		sourceColumn: field
+
+		annotation SummarizationSetBy = Automatic
+
+	column rule
+		dataType: string
+		lineageTag: b3ea1ad2-926c-589b-aca3-b83ae0cac2a2
+		summarizeBy: none
+		sourceColumn: rule
+
+		annotation SummarizationSetBy = Automatic
+
+	column team
+		dataType: string
+		lineageTag: a48bb3a5-319f-5b29-a516-ebf445d9d6be
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_passing
+		dataType: double
+		formatString: 0.0
+		lineageTag: 02246000-ebd6-5d51-886e-c471f3d5cbff
+		summarizeBy: none
+		sourceColumn: pct_passing
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dq_by_team = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "outputs\dq_lob_by_team.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed0 = Table.TransformColumnTypes(Promoted, {{"dimension", type text}, {"field", type text}, {"rule", type text}, {"Cambridge Locality Team", type number}, {"East Cambridgeshire Locality Team", type number}, {"Fenland Locality Team", type number}, {"Huntingdonshire Locality Team", type number}, {"South Cambridgeshire Locality Team", type number}}, "en-GB"),
+				    Typed = Table.UnpivotOtherColumns(Typed0, {"dimension", "field", "rule"}, "team", "pct_passing")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,619 @@
+table fact_lsoa_profile
+	lineageTag: 44ed55a3-ffa9-5e90-a14a-9a691a7c55e7
+
+	measure Population = SUM ( fact_lsoa_profile[census_pop_2021] )
+		formatString: #,0
+		lineageTag: 30fcc01e-3d55-5088-99ee-0ec0aa21db37
+
+	measure 'Pop 65+' = SUM ( fact_lsoa_profile[pop_65_plus] )
+		formatString: #,0
+		lineageTag: 4705b1f8-53e0-5445-9952-f839f0613c39
+
+	measure 'Pop 85+' = SUM ( fact_lsoa_profile[pop_85_plus] )
+		formatString: #,0
+		lineageTag: 8e08751b-4137-5e42-a1a0-bdbb7a06d0c4
+
+	measure '% Aged 65+' = DIVIDE ( [Pop 65+], [Population] )
+		formatString: 0.0%
+		lineageTag: 98a1aaf9-b5b9-5a1a-9143-bd39253e8e1c
+
+	measure LSOAs = COUNTROWS ( fact_lsoa_profile )
+		formatString: #,0
+		lineageTag: 812f5ec1-d400-555e-ab4e-2a26cd491750
+
+	measure 'LSOAs in Most Deprived 20%' = CALCULATE ( [LSOAs], fact_lsoa_profile[nat_most_deprived_20pct] = 1 )
+		formatString: #,0
+		lineageTag: a0a591d8-c654-54df-8544-8b5a11b7ca58
+
+	measure 'LSOAs in OPVI Top Quintile' = CALCULATE ( [LSOAs], fact_lsoa_profile[opvi_quintile] = 1 )
+		formatString: #,0
+		lineageTag: 24eab693-52d0-5e9b-8dd2-d2617df8bfc8
+
+	measure 'IMD Score (pop-weighted)' =
+			DIVIDE (
+			    SUMX ( fact_lsoa_profile, fact_lsoa_profile[imd_score] * fact_lsoa_profile[census_pop_2021] ),
+			    [Population]
+			)
+		formatString: 0.0
+		lineageTag: a378a339-2bc7-5edf-b7bf-45168404c7f9
+
+	measure 'Avg OPVI Score' = AVERAGE ( fact_lsoa_profile[opvi_score] )
+		formatString: 0
+		lineageTag: a364e40c-defa-5df7-a4f2-af95ebd29171
+
+	measure Longitude = AVERAGEX ( fact_lsoa_profile, RELATED ( dim_lsoa[lon] ) )
+		formatString: 0.000
+		lineageTag: 49324b58-e13e-5de7-bc91-b1108eab977d
+
+	measure Latitude = AVERAGEX ( fact_lsoa_profile, RELATED ( dim_lsoa[lat] ) )
+		formatString: 0.000
+		lineageTag: 5615ba3b-1b18-52fe-9723-d951dfacea75
+
+	column lsoa_code
+		dataType: string
+		lineageTag: b963f254-4c5f-514b-9ee3-5e9447c4fc33
+		summarizeBy: none
+		sourceColumn: lsoa_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column iod_pop_mid2022
+		dataType: int64
+		formatString: 0
+		lineageTag: e19c0186-04a5-55c7-976b-5f8bdb5088d6
+		summarizeBy: sum
+		sourceColumn: iod_pop_mid2022
+
+		annotation SummarizationSetBy = Automatic
+
+	column iod_pop_0_15_mid2022
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f06e093-67a1-5a21-91b0-8edebf935dff
+		summarizeBy: sum
+		sourceColumn: iod_pop_0_15_mid2022
+
+		annotation SummarizationSetBy = Automatic
+
+	column iod_pop_60_plus_mid2022
+		dataType: int64
+		formatString: 0
+		lineageTag: bbe13ba2-d979-5588-a44a-77abe84215f7
+		summarizeBy: sum
+		sourceColumn: iod_pop_60_plus_mid2022
+
+		annotation SummarizationSetBy = Automatic
+
+	column imd_score
+		dataType: double
+		formatString: 0.0
+		lineageTag: f906401b-50c9-5081-a978-8f52111b8bd6
+		summarizeBy: none
+		sourceColumn: imd_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column imd_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 367d6a84-c7ae-557f-91eb-27b04593be67
+		summarizeBy: none
+		sourceColumn: imd_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column imd_decile
+		dataType: int64
+		formatString: 0
+		lineageTag: ecfb5c34-542e-5ce2-a9af-4e91c9927794
+		summarizeBy: none
+		sourceColumn: imd_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column income_rate
+		dataType: double
+		formatString: 0.0
+		lineageTag: cddbdcd3-b50d-54ba-bd06-47db5c943744
+		summarizeBy: sum
+		sourceColumn: income_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	column income_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: eaa7af43-4374-5e69-b90a-66a61df3aa32
+		summarizeBy: none
+		sourceColumn: income_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column income_decile
+		dataType: int64
+		formatString: 0
+		lineageTag: 417acb91-5818-50a9-9758-e75dcb558f43
+		summarizeBy: none
+		sourceColumn: income_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column employment_rate
+		dataType: double
+		formatString: 0.0
+		lineageTag: 58a5e287-2806-5cb3-995b-057b19f6992b
+		summarizeBy: sum
+		sourceColumn: employment_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	column employment_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: fdeaf55b-b198-5c74-ab60-101f114ffb61
+		summarizeBy: none
+		sourceColumn: employment_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column employment_decile
+		dataType: int64
+		formatString: 0
+		lineageTag: 0833a361-430f-5ced-a1cf-d568e61f2969
+		summarizeBy: none
+		sourceColumn: employment_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column education_score
+		dataType: double
+		formatString: 0.0
+		lineageTag: 6ecf053c-20dc-56f9-8a99-13ab30ea9da2
+		summarizeBy: sum
+		sourceColumn: education_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column education_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 1ba43840-fa3a-5e1d-bd02-49208320dece
+		summarizeBy: none
+		sourceColumn: education_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column education_decile
+		dataType: int64
+		formatString: 0
+		lineageTag: 0c754422-bb31-52a2-8453-8c203571b361
+		summarizeBy: none
+		sourceColumn: education_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column health_score
+		dataType: double
+		formatString: 0.0
+		lineageTag: f6fb914a-579a-5fe2-8a57-eab70979ef4c
+		summarizeBy: sum
+		sourceColumn: health_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column health_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 8d58565b-e8c9-56d3-8bf3-d5fc2813087e
+		summarizeBy: none
+		sourceColumn: health_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column health_decile
+		dataType: int64
+		formatString: 0
+		lineageTag: bf8e71cf-a4d1-518c-b785-a3c090455d22
+		summarizeBy: none
+		sourceColumn: health_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column crime_score
+		dataType: double
+		formatString: 0.0
+		lineageTag: 4ca41e9b-48a0-5d2a-a5e3-2037e6a48cc3
+		summarizeBy: sum
+		sourceColumn: crime_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column crime_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 73f3c681-5188-515f-9a38-34e7f969e900
+		summarizeBy: none
+		sourceColumn: crime_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column crime_decile
+		dataType: int64
+		formatString: 0
+		lineageTag: 547a4a01-0bda-5806-9b0b-a907575eefb6
+		summarizeBy: none
+		sourceColumn: crime_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column barriers_score
+		dataType: double
+		formatString: 0.0
+		lineageTag: 3f372c24-9d55-5442-9adb-cffc72857769
+		summarizeBy: sum
+		sourceColumn: barriers_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column barriers_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: c86accbd-0ff3-5f74-b471-a13c25f044a8
+		summarizeBy: none
+		sourceColumn: barriers_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column barriers_decile
+		dataType: int64
+		formatString: 0
+		lineageTag: 3b61e5d4-ec43-526d-9e01-d9939abb5746
+		summarizeBy: none
+		sourceColumn: barriers_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column living_env_score
+		dataType: double
+		formatString: 0.0
+		lineageTag: 6a80cc17-f916-590f-a32f-81ca5bd6c3b7
+		summarizeBy: sum
+		sourceColumn: living_env_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column living_env_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 46238241-c2e9-56e8-8acc-703ad1e8c5f9
+		summarizeBy: none
+		sourceColumn: living_env_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column living_env_decile
+		dataType: int64
+		formatString: 0
+		lineageTag: 1adaf56b-0f9d-5ded-afb8-0244ed1f7f62
+		summarizeBy: none
+		sourceColumn: living_env_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column idaci_rate
+		dataType: double
+		formatString: 0.0
+		lineageTag: b0b25018-8ddf-55da-9d4a-7fb2e4c86d6a
+		summarizeBy: sum
+		sourceColumn: idaci_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	column idaci_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 86f94947-9e89-5d50-81b0-4e4c68aa1641
+		summarizeBy: none
+		sourceColumn: idaci_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column idaci_decile
+		dataType: int64
+		formatString: 0
+		lineageTag: 6558150a-7305-5b46-9bb6-ec7feb7236a8
+		summarizeBy: none
+		sourceColumn: idaci_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column idaopi_rate
+		dataType: double
+		formatString: 0.0
+		lineageTag: 62def66b-a4c8-515e-8ccc-6fba811cdf23
+		summarizeBy: sum
+		sourceColumn: idaopi_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	column idaopi_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: b5a65739-53ff-54ae-9f89-599ad6f9ae2f
+		summarizeBy: none
+		sourceColumn: idaopi_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column idaopi_decile
+		dataType: int64
+		formatString: 0
+		lineageTag: c9c81d07-c191-52ec-827c-ecd409c4c6d9
+		summarizeBy: none
+		sourceColumn: idaopi_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column geog_barriers_score
+		dataType: double
+		formatString: 0.0
+		lineageTag: 17885cbf-c1fa-50e1-8779-8c730ca43434
+		summarizeBy: sum
+		sourceColumn: geog_barriers_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column geog_barriers_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: c7f1e688-067f-5cae-8f71-72df252833c0
+		summarizeBy: none
+		sourceColumn: geog_barriers_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column geog_barriers_decile
+		dataType: int64
+		formatString: 0
+		lineageTag: 982bcf29-455e-555e-9464-9c90bc29489d
+		summarizeBy: none
+		sourceColumn: geog_barriers_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column census_pop_2021
+		dataType: int64
+		formatString: 0
+		lineageTag: 910460fc-5501-51c8-8f69-8812cd3230fa
+		summarizeBy: sum
+		sourceColumn: census_pop_2021
+
+		annotation SummarizationSetBy = Automatic
+
+	column pop_65_plus
+		dataType: int64
+		formatString: 0
+		lineageTag: 965343a6-b953-55d3-92f9-f90dfa9db302
+		summarizeBy: sum
+		sourceColumn: pop_65_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column pop_85_plus
+		dataType: int64
+		formatString: 0
+		lineageTag: e459b711-5081-5376-8397-812a6d327aba
+		summarizeBy: sum
+		sourceColumn: pop_85_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column pop_0_14
+		dataType: int64
+		formatString: 0
+		lineageTag: 26daffc8-b3a4-556d-b812-997202c2ef40
+		summarizeBy: sum
+		sourceColumn: pop_0_14
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_65_plus
+		dataType: double
+		formatString: 0.0
+		lineageTag: be34a04e-a846-526a-b98e-8dff4302b156
+		summarizeBy: none
+		sourceColumn: pct_65_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_85_plus
+		dataType: double
+		formatString: 0.0
+		lineageTag: 28bd774e-6402-5e3b-8621-0f6b9edac208
+		summarizeBy: none
+		sourceColumn: pct_85_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column households
+		dataType: int64
+		formatString: 0
+		lineageTag: a9d83390-3e07-5c1a-b6e4-11a1efca502e
+		summarizeBy: sum
+		sourceColumn: households
+
+		annotation SummarizationSetBy = Automatic
+
+	column hh_one_person_66_plus
+		dataType: int64
+		formatString: 0
+		lineageTag: bec287a1-4dee-51ad-9116-d2040ce119f6
+		summarizeBy: sum
+		sourceColumn: hh_one_person_66_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_hh_one_person_66_plus
+		dataType: double
+		formatString: 0.0
+		lineageTag: c1fa67f6-3842-549a-89c1-6f2e91368b78
+		summarizeBy: none
+		sourceColumn: pct_hh_one_person_66_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_hh_lone_parent_dep_children
+		dataType: double
+		formatString: 0.0
+		lineageTag: 4e6d7da7-0523-5bcf-b0c9-11feaf0ee81d
+		summarizeBy: none
+		sourceColumn: pct_hh_lone_parent_dep_children
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_ethnic_minority
+		dataType: double
+		formatString: 0.0
+		lineageTag: 4d6029d4-f213-5d2e-8633-97676f20f583
+		summarizeBy: none
+		sourceColumn: pct_ethnic_minority
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_bad_health
+		dataType: double
+		formatString: 0.0
+		lineageTag: 6b877b0d-18ee-5260-9368-4bdc5fc4f541
+		summarizeBy: none
+		sourceColumn: pct_bad_health
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_disabled
+		dataType: double
+		formatString: 0.0
+		lineageTag: 85371b44-8630-5634-b378-e1ad650588a5
+		summarizeBy: none
+		sourceColumn: pct_disabled
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_disabled_limited_a_lot
+		dataType: double
+		formatString: 0.0
+		lineageTag: 28d963d5-a0fd-5853-a576-68f17c434f74
+		summarizeBy: none
+		sourceColumn: pct_disabled_limited_a_lot
+
+		annotation SummarizationSetBy = Automatic
+
+	column hh_no_car
+		dataType: int64
+		formatString: 0
+		lineageTag: 65b0b3e0-73e9-5618-8a38-23f8577be8a0
+		summarizeBy: sum
+		sourceColumn: hh_no_car
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_no_car
+		dataType: double
+		formatString: 0.0
+		lineageTag: 4ebc994f-2b00-5095-a6f6-906e4dbe6ccf
+		summarizeBy: none
+		sourceColumn: pct_no_car
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_owned
+		dataType: double
+		formatString: 0.0
+		lineageTag: f200b4e0-4711-5686-9d81-2e55ecc15966
+		summarizeBy: none
+		sourceColumn: pct_owned
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_social_rented
+		dataType: double
+		formatString: 0.0
+		lineageTag: f3d3ec32-0e89-5bcc-8e71-e983b7695383
+		summarizeBy: none
+		sourceColumn: pct_social_rented
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_private_rented
+		dataType: double
+		formatString: 0.0
+		lineageTag: 30473d91-e2f1-5927-b968-aecba2068e7f
+		summarizeBy: none
+		sourceColumn: pct_private_rented
+
+		annotation SummarizationSetBy = Automatic
+
+	column pop_density_per_km2
+		dataType: double
+		formatString: 0.0
+		lineageTag: 0614e674-22d5-569f-8dbd-e3e032c48c42
+		summarizeBy: sum
+		sourceColumn: pop_density_per_km2
+
+		annotation SummarizationSetBy = Automatic
+
+	column nat_most_deprived_20pct
+		dataType: int64
+		formatString: 0
+		lineageTag: 2f16a52e-8984-5dc2-acf1-9be08c151987
+		summarizeBy: none
+		sourceColumn: nat_most_deprived_20pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column opvi_score
+		dataType: double
+		formatString: 0.0
+		lineageTag: bf54abb2-f1a0-5cde-a756-333cae61f95c
+		summarizeBy: none
+		sourceColumn: opvi_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column opvi_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 29aea2b5-9b54-5d73-b220-e121f436be2e
+		summarizeBy: none
+		sourceColumn: opvi_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column opvi_quintile
+		dataType: int64
+		formatString: 0
+		lineageTag: 8905a082-54b8-5826-8f5b-0ff365551feb
+		summarizeBy: none
+		sourceColumn: opvi_quintile
+
+		annotation SummarizationSetBy = Automatic
+
+	column opvi_band
+		dataType: string
+		lineageTag: c656fdf5-a1af-5dff-b9f8-9202f816cfd5
+		summarizeBy: none
+		sourceColumn: opvi_band
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_lsoa_profile = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "data\processed\powerbi\fact_lsoa_profile.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed0 = Table.TransformColumnTypes(Promoted, {{"lsoa_code", type text}, {"iod_pop_mid2022", Int64.Type}, {"iod_pop_0_15_mid2022", Int64.Type}, {"iod_pop_60_plus_mid2022", Int64.Type}, {"imd_score", type number}, {"imd_rank", Int64.Type}, {"imd_decile", Int64.Type}, {"income_rate", type number}, {"income_rank", Int64.Type}, {"income_decile", Int64.Type}, {"employment_rate", type number}, {"employment_rank", Int64.Type}, {"employment_decile", Int64.Type}, {"education_score", type number}, {"education_rank", Int64.Type}, {"education_decile", Int64.Type}, {"health_score", type number}, {"health_rank", Int64.Type}, {"health_decile", Int64.Type}, {"crime_score", type number}, {"crime_rank", Int64.Type}, {"crime_decile", Int64.Type}, {"barriers_score", type number}, {"barriers_rank", Int64.Type}, {"barriers_decile", Int64.Type}, {"living_env_score", type number}, {"living_env_rank", Int64.Type}, {"living_env_decile", Int64.Type}, {"idaci_rate", type number}, {"idaci_rank", Int64.Type}, {"idaci_decile", Int64.Type}, {"idaopi_rate", type number}, {"idaopi_rank", Int64.Type}, {"idaopi_decile", Int64.Type}, {"geog_barriers_score", type number}, {"geog_barriers_rank", Int64.Type}, {"geog_barriers_decile", Int64.Type}, {"census_pop_2021", Int64.Type}, {"pop_65_plus", Int64.Type}, {"pop_85_plus", Int64.Type}, {"pop_0_14", Int64.Type}, {"pct_65_plus", type number}, {"pct_85_plus", type number}, {"households", Int64.Type}, {"hh_one_person_66_plus", Int64.Type}, {"pct_hh_one_person_66_plus", type number}, {"pct_hh_lone_parent_dep_children", type number}, {"pct_ethnic_minority", type number}, {"pct_bad_health", type number}, {"pct_disabled", type number}, {"pct_disabled_limited_a_lot", type number}, {"hh_no_car", Int64.Type}, {"pct_no_car", type number}, {"pct_owned", type number}, {"pct_social_rented", type number}, {"pct_private_rented", type number}, {"pop_density_per_km2", type number}, {"nat_most_deprived_20pct", Int64.Type}, {"opvi_score", type number}, {"opvi_rank", Int64.Type}, {"opvi_quintile", Int64.Type}}, "en-GB"),
+				    Typed = Table.AddColumn(Typed0, "opvi_band", each "Q" & Text.From([opvi_quintile]) & (if [opvi_quintile] = 1 then " (most vulnerable)" else if [opvi_quintile] = 5 then " (least vulnerable)" else ""), type text)
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

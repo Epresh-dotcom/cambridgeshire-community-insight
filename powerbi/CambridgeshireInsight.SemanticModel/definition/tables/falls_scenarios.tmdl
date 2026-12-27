@@ -1,0 +1,82 @@
+table falls_scenarios
+	lineageTag: 37ae027e-1c13-5e32-89a8-d785444c986c
+
+	measure 'Projected Falls Admissions' = SUM ( falls_scenarios[falls_admissions] )
+		formatString: #,0
+		lineageTag: 9bbae8fa-787f-5447-9732-a820595da5b2
+
+	measure 'Admissions Avoided' = SUM ( falls_scenarios[avoided_vs_no_change] )
+		formatString: #,0
+		lineageTag: fab70cd9-6d76-5b21-80e3-fd023d4edbdc
+
+	column period
+		dataType: string
+		lineageTag: 828387ac-23f5-5bcc-aff0-04338c7c3c59
+		summarizeBy: none
+		sourceColumn: period
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_basis
+		dataType: string
+		lineageTag: 44ee1bd9-4d49-5a9e-bd63-1e42d2cb7886
+		summarizeBy: none
+		sourceColumn: population_basis
+
+		annotation SummarizationSetBy = Automatic
+
+	column scenario
+		dataType: string
+		lineageTag: 4dcc4bb2-a0ef-55b3-9a78-0de2290ef0a5
+		summarizeBy: none
+		sourceColumn: scenario
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_65_plus
+		dataType: int64
+		formatString: 0
+		lineageTag: 0bfb31ac-20de-57f3-8359-6e0ecd8ed40b
+		summarizeBy: sum
+		sourceColumn: population_65_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column rate_per_100k
+		dataType: double
+		formatString: 0.0
+		lineageTag: a1465f2c-19de-55fe-a841-c6a886599733
+		summarizeBy: none
+		sourceColumn: rate_per_100k
+
+		annotation SummarizationSetBy = Automatic
+
+	column falls_admissions
+		dataType: int64
+		formatString: 0
+		lineageTag: 6b9b9277-e997-5ba1-839c-5a8737d7ea8a
+		summarizeBy: sum
+		sourceColumn: falls_admissions
+
+		annotation SummarizationSetBy = Automatic
+
+	column avoided_vs_no_change
+		dataType: int64
+		formatString: 0
+		lineageTag: 368a014b-9b3f-59bb-8d21-ebda09060d6a
+		summarizeBy: sum
+		sourceColumn: avoided_vs_no_change
+
+		annotation SummarizationSetBy = Automatic
+
+	partition falls_scenarios = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "outputs\tables\falls_prevention_scenarios.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"period", type text}, {"population_basis", type text}, {"scenario", type text}, {"population_65_plus", Int64.Type}, {"rate_per_100k", type number}, {"falls_admissions", Int64.Type}, {"avoided_vs_no_change", Int64.Type}}, "en-GB")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

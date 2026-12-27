@@ -8,8 +8,10 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent / "src"))
+sys.path.insert(1, str(Path(__file__).parent / "powerbi"))
 
 import analysis  # noqa: E402
+import build_pbip  # noqa: E402
 import build_site  # noqa: E402
 import dashboard  # noqa: E402
 import export_pdf  # noqa: E402
@@ -33,6 +35,7 @@ if __name__ == "__main__":
     dashboard.main()
     export_pdf.main()
     dashboard.main()  # rebuild so the freshly exported PDFs are embedded in the Downloads section
+    build_pbip.main()
     build_site.main()
     package.main()
     print(f"\nDone in {time.time() - start:.0f}s. Open outputs/dashboard.html")

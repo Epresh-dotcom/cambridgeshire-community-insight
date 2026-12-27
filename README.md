@@ -42,7 +42,7 @@ dashboard, a briefing note, a scorecard pack and a data quality report for data 
 | [`outputs/dq_issues_log.csv`](outputs/dq_issues_log.csv) | Record-level issues log with a suggested action for each issue (pseudonymised) | System administrators |
 | [`docs/blog_post.md`](docs/blog_post.md) | Plain-English blog post on the findings | Staff, public |
 | [`data/processed/cambs_insight.sqlite`](data/processed) | Star-schema database, also exported as Power BI-ready CSVs | Analysts |
-| [`powerbi/`](powerbi/README.md) | Power BI data model, relationships and DAX measures | BI developers |
+| [`powerbi/`](powerbi/README.md) | Native Power BI report (`.pbix`, plus a Power BI Project in TMDL and PBIR): 5 pages, 11-table model, 29 DAX measures | BI developers, Power BI users |
 | [`sql/queries.sql`](sql/queries.sql) | Example analytical SQL with window functions, CTEs and conditional aggregation | Analysts |
 
 ![Benchmarking](docs/images/dashboard_benchmarking.png)
@@ -57,7 +57,7 @@ dashboard, a briefing note, a scorecard pack and a data quality report for data 
 | Geospatial analysis | Neighbourhood-level deprivation and vulnerability mapping on LSOA boundaries, with the rural-urban classification |
 | Validation | Testing the vulnerability index against independent hospital outcomes at MSOA level, benchmarked against IMD alone |
 | Data quality assurance | Automated validation, reconciliation and exception reporting: 20 published-data checks, 12 line-of-business rules with RAG ratings, and a record-level issues log (`src/quality.py`) |
-| Business intelligence | Interactive dashboard, district scorecard, peer benchmarking, SQLite star schema, SQL, and a Power BI data model with DAX measures |
+| Business intelligence | A native Power BI report (star-schema model, Power Query, 29 DAX measures, slicers and drill-down), an interactive HTML dashboard, a district scorecard, peer benchmarking and analytical SQL |
 | Stakeholder communication | Executive briefing, evidence-based recommendations, an Excel scorecard pack and a plain-English blog post |
 | Information governance | Synthetic datasets, pseudonymisation, test-range NHS numbers and disclosure controls (see [`docs/data_protection.md`](docs/data_protection.md)) |
 
@@ -95,7 +95,7 @@ src/
   dashboard.py      interactive HTML dashboard
   run_sql.py        runs sql/queries.sql
 sql/                example analytical SQL
-powerbi/            Power BI model and DAX measures
+powerbi/            Power BI report (.pbix and Power BI Project source) and its generator
 tests/              pytest unit tests
 docs/               methodology, data protection, blog post
 outputs/            all generated outputs

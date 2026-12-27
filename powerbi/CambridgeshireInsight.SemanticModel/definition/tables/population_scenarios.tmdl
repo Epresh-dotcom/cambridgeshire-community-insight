@@ -1,0 +1,60 @@
+table population_scenarios
+	lineageTag: 13e90f0c-bc67-5bd1-b264-6f9caed3db87
+
+	measure 'Scenario Population' = SUM ( population_scenarios[population] )
+		formatString: #,0
+		lineageTag: 675f97ac-35eb-50e7-ae13-0d331408f34f
+
+	column area_name
+		dataType: string
+		lineageTag: 7a416e94-28e1-580a-b9f3-413b5cb740c7
+		summarizeBy: none
+		sourceColumn: area_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column age_group
+		dataType: string
+		lineageTag: 09875e5f-67fa-5e8a-a092-d04a05b469b8
+		summarizeBy: none
+		sourceColumn: age_group
+
+		annotation SummarizationSetBy = Automatic
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 289a22e1-8adb-5a63-b2d6-3bb263728576
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column scenario
+		dataType: string
+		lineageTag: 40eda80d-2005-584d-bc51-2d5226be1bcc
+		summarizeBy: none
+		sourceColumn: scenario
+
+		annotation SummarizationSetBy = Automatic
+
+	column population
+		dataType: int64
+		formatString: 0
+		lineageTag: 1c91edee-ebae-5034-acf5-9f0955a3a140
+		summarizeBy: sum
+		sourceColumn: population
+
+		annotation SummarizationSetBy = Automatic
+
+	partition population_scenarios = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "outputs\tables\population_scenarios.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"area_name", type text}, {"age_group", type text}, {"year", Int64.Type}, {"scenario", type text}, {"population", Int64.Type}}, "en-GB")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -6,3 +6,5 @@ __pycache__/
 *.pyc
 .venv/
 site/
+# Power BI Desktop local settings and data cache
+**/.pbi/

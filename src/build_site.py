@@ -7,6 +7,7 @@ GH_USER = "Epresh-dotcom"
 REPO = "cambridgeshire-community-insight"
 SITE_URL = f"https://{GH_USER.lower()}.github.io/{REPO}/"
 CODE_URL = f"https://github.com/{GH_USER}/{REPO}"
+PBIX = "powerbi/CambridgeshireInsight.pbix"
 
 
 def landing_page(f):
@@ -18,6 +19,9 @@ def landing_page(f):
         ("outputs/cambridgeshire_scorecard.xlsx", "Scorecard pack (Excel)", "District RAG scorecard, benchmarking, priority areas, forecasts"),
         (CODE_URL, "Source code (GitHub)", "Python pipeline, SQL, tests, Power BI model and methodology"),
     ]
+    if (C.ROOT / PBIX).exists():
+        cards.insert(5, (PBIX, "Power BI report (.pbix)",
+                         "Native Power BI report: 5 pages, star-schema model, 29 DAX measures. Opens in Power BI Desktop"))
     card_html = "".join(f"<a class='card' href='{h}'><b>{t}</b><span>{d}</span></a>" for h, t, d in cards)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">

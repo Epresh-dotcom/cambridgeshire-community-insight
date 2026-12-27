@@ -1,0 +1,4 @@
+expression ProjectFolder = "C:\Users\Ebuka Ogbonna\cambridgeshire-community-insight\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 817edb46-abec-539e-b880-bd17eff2276e
+
+	annotation PBI_ResultType = Text

@@ -1,0 +1,139 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "ed60532f657854c48",
+  "position": {
+    "x": 650,
+    "y": 485,
+    "z": 5000,
+    "height": 220,
+    "width": 610,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "index_validation"
+                    }
+                  },
+                  "Property": "outcome"
+                }
+              },
+              "queryRef": "index_validation.outcome",
+              "nativeQueryRef": "outcome",
+              "displayName": "Independent outcome"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "index_validation"
+                    }
+                  },
+                  "Property": "spearman_rho_opvi"
+                }
+              },
+              "queryRef": "index_validation.spearman_rho_opvi",
+              "nativeQueryRef": "spearman_rho_opvi",
+              "displayName": "Correlation with OPVI"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "index_validation"
+                    }
+                  },
+                  "Property": "rho_95ci"
+                }
+              },
+              "queryRef": "index_validation.rho_95ci",
+              "nativeQueryRef": "rho_95ci",
+              "displayName": "95% CI"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "index_validation"
+                    }
+                  },
+                  "Property": "spearman_rho_imd_only"
+                }
+              },
+              "queryRef": "index_validation.spearman_rho_imd_only",
+              "nativeQueryRef": "spearman_rho_imd_only",
+              "displayName": "Correlation with IMD alone"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Validation: correlation with outcomes the index does not use (MSOA level)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#003B5C'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

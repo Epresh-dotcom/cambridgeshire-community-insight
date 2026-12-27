@@ -1,0 +1,16 @@
+{
+  "name": "Cambridgeshire Insight",
+  "dataColors": [
+    "#005A8C",
+    "#00857C",
+    "#C2410C",
+    "#7C3AED",
+    "#B45309",
+    "#65A30D",
+    "#DC2626",
+    "#6B7280"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#00857C"
+}

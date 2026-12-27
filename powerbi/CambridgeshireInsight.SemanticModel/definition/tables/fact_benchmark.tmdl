@@ -1,0 +1,195 @@
+table fact_benchmark
+	lineageTag: e7181113-eb30-59aa-87de-7d16e0ed5e85
+
+	measure 'Latest Period' =
+			CALCULATE (
+			    MAX ( fact_benchmark[period_sort] ),
+			    REMOVEFILTERS ( fact_benchmark[area_name], fact_benchmark[area_code], fact_benchmark[period], fact_benchmark[period_sort] ),
+			    fact_benchmark[area_role] = "Cambridgeshire"
+			)
+		formatString: 0
+		lineageTag: 6799b70c-14c9-5a27-87a0-b23904139be2
+
+	measure 'Latest Value' =
+			VAR P = [Latest Period]
+			RETURN
+			    IF ( HASONEVALUE ( dim_indicator[indicator_id] ),
+			        CALCULATE ( AVERAGE ( fact_benchmark[value] ), fact_benchmark[period_sort] = P ) )
+		formatString: #,0.0
+		lineageTag: 5687ccab-b1d7-5c54-8d23-18a6e253c590
+
+	measure 'Cambs Value' = CALCULATE ( AVERAGE ( fact_benchmark[value] ), fact_benchmark[area_role] = "Cambridgeshire" )
+		formatString: #,0.0
+		lineageTag: fa007a53-d8fa-5289-8a09-2ac19393a962
+
+	measure 'England Value' = CALCULATE ( AVERAGE ( fact_benchmark[value] ), fact_benchmark[area_role] = "England" )
+		formatString: #,0.0
+		lineageTag: 5d45a0e5-73d9-5db7-ad76-e4737ceb66fb
+
+	measure 'Peer Median Value' = CALCULATE ( MEDIAN ( fact_benchmark[value] ), fact_benchmark[area_role] = "Peer" )
+		formatString: #,0.0
+		lineageTag: 703e60bb-ee8e-544b-873e-183066701e5b
+
+	measure 'Cambs Latest Value' =
+			VAR P = [Latest Period]
+			RETURN CALCULATE ( [Cambs Value], fact_benchmark[period_sort] = P )
+		formatString: #,0.0
+		lineageTag: d954d759-0cbe-5e62-93f0-18df912d29ff
+
+	measure 'England Latest Value' =
+			VAR P = [Latest Period]
+			RETURN CALCULATE ( [England Value], fact_benchmark[period_sort] = P )
+		formatString: #,0.0
+		lineageTag: d786f6e0-55a7-5c39-8ebb-e81eaf369482
+
+	measure 'Peer Median Latest' =
+			VAR P = [Latest Period]
+			RETURN CALCULATE ( [Peer Median Value], fact_benchmark[period_sort] = P )
+		formatString: #,0.0
+		lineageTag: d91dea74-ed8c-547f-a887-52bc1b614bd6
+
+	measure 'Latest Period Label' =
+			VAR P = [Latest Period]
+			RETURN CALCULATE ( MAX ( fact_benchmark[period] ), fact_benchmark[period_sort] = P )
+		lineageTag: 122b1a80-3e8d-55f2-a478-d457424e5a70
+
+	measure 'Cambs vs England' =
+			VAR P = [Latest Period]
+			VAR Lci = CALCULATE ( AVERAGE ( fact_benchmark[lci95] ), fact_benchmark[area_role] = "Cambridgeshire", fact_benchmark[period_sort] = P )
+			VAR Uci = CALCULATE ( AVERAGE ( fact_benchmark[uci95] ), fact_benchmark[area_role] = "Cambridgeshire", fact_benchmark[period_sort] = P )
+			VAR Eng = [England Latest Value]
+			VAR Pol = SELECTEDVALUE ( dim_indicator[polarity] )
+			RETURN
+			SWITCH ( TRUE (),
+			    ISBLANK ( Lci ) || ISBLANK ( Eng ), "Not tested",
+			    Lci > Eng, IF ( Pol = 1, "Better", "Worse" ),
+			    Uci < Eng, IF ( Pol = 1, "Worse", "Better" ),
+			    "Similar"
+			)
+		lineageTag: 3733bfd5-c1d9-5b63-8335-34cc5861e21e
+
+	measure 'Rank in Peer Group' =
+			VAR P = [Latest Period]
+			VAR Pol = SELECTEDVALUE ( dim_indicator[polarity] )
+			VAR Mine = [Cambs Latest Value]
+			VAR Areas = CALCULATETABLE ( VALUES ( fact_benchmark[area_code] ), fact_benchmark[area_role] <> "England", fact_benchmark[period_sort] = P )
+			VAR Better = COUNTROWS ( FILTER ( Areas,
+			    CALCULATE ( AVERAGE ( fact_benchmark[value] ), fact_benchmark[period_sort] = P ) * Pol > Mine * Pol ) )
+			RETURN IF ( NOT ISBLANK ( Mine ), FORMAT ( Better + 1, "0" ) & " of " & FORMAT ( COUNTROWS ( Areas ), "0" ) )
+		lineageTag: 7da4f6d7-5165-5b50-8272-d5e05a4c51e0
+
+	column indicator_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 48a050c2-334b-5b2a-8067-bad585d62641
+		summarizeBy: none
+		sourceColumn: indicator_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column area_code
+		dataType: string
+		lineageTag: efafff8c-1ee6-511b-9428-922345f498dc
+		summarizeBy: none
+		sourceColumn: area_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column area_name
+		dataType: string
+		lineageTag: edfb913f-672a-5077-8b5f-21749240285c
+		summarizeBy: none
+		sourceColumn: area_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column area_role
+		dataType: string
+		lineageTag: 5a11c86b-f0d9-5cbf-accb-148cfd0e52fe
+		summarizeBy: none
+		sourceColumn: area_role
+
+		annotation SummarizationSetBy = Automatic
+
+	column period
+		dataType: string
+		lineageTag: dfe2cd3d-eba2-59e6-9603-4551b96f6727
+		summarizeBy: none
+		sourceColumn: period
+		sortByColumn: period_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column period_sort
+		dataType: int64
+		formatString: 0
+		lineageTag: fde68e53-cc56-59b0-8052-e82e76289326
+		summarizeBy: none
+		sourceColumn: period_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column value
+		dataType: double
+		formatString: 0.0
+		lineageTag: f879a84a-56c8-5b0e-9ba9-fe2d4d9be03e
+		summarizeBy: none
+		sourceColumn: value
+
+		annotation SummarizationSetBy = Automatic
+
+	column lci95
+		dataType: double
+		formatString: 0.0
+		lineageTag: 0ecfe2a6-d9b7-5e91-b255-087d342bd6fa
+		summarizeBy: none
+		sourceColumn: lci95
+
+		annotation SummarizationSetBy = Automatic
+
+	column uci95
+		dataType: double
+		formatString: 0.0
+		lineageTag: 75a7e14f-1d52-528d-9127-c7ac0002d637
+		summarizeBy: none
+		sourceColumn: uci95
+
+		annotation SummarizationSetBy = Automatic
+
+	column count
+		dataType: double
+		formatString: 0.0
+		lineageTag: 0a2bfd45-175d-5563-87b4-8f9a14923660
+		summarizeBy: sum
+		sourceColumn: count
+
+		annotation SummarizationSetBy = Automatic
+
+	column denominator
+		dataType: double
+		formatString: 0.0
+		lineageTag: 654f3267-bb37-5a9e-abd2-715573172ae3
+		summarizeBy: sum
+		sourceColumn: denominator
+
+		annotation SummarizationSetBy = Automatic
+
+	column value_note
+		dataType: string
+		lineageTag: f7b6d811-b88b-5419-84e0-363bc864ac00
+		summarizeBy: none
+		sourceColumn: value_note
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_benchmark = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "data\processed\powerbi\fact_benchmark.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"indicator_id", Int64.Type}, {"area_code", type text}, {"area_name", type text}, {"area_role", type text}, {"period", type text}, {"period_sort", Int64.Type}, {"value", type number}, {"lci95", type number}, {"uci95", type number}, {"count", type number}, {"denominator", type number}, {"value_note", type text}}, "en-GB")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

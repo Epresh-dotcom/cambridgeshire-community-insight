@@ -1,0 +1,172 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "db607ff71e3d5578b",
+  "position": {
+    "x": 650,
+    "y": 80,
+    "z": 4000,
+    "height": 390,
+    "width": 610,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_lsoa"
+                    }
+                  },
+                  "Property": "lsoa_name"
+                }
+              },
+              "queryRef": "dim_lsoa.lsoa_name",
+              "nativeQueryRef": "lsoa_name",
+              "displayName": "Neighbourhood (LSOA)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_lsoa"
+                    }
+                  },
+                  "Property": "urban_rural"
+                }
+              },
+              "queryRef": "dim_lsoa.urban_rural",
+              "nativeQueryRef": "urban_rural",
+              "displayName": "Urban/rural"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lsoa_profile"
+                    }
+                  },
+                  "Property": "opvi_score"
+                }
+              },
+              "queryRef": "fact_lsoa_profile.opvi_score",
+              "nativeQueryRef": "opvi_score",
+              "displayName": "OPVI score"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lsoa_profile"
+                    }
+                  },
+                  "Property": "imd_decile"
+                }
+              },
+              "queryRef": "fact_lsoa_profile.imd_decile",
+              "nativeQueryRef": "imd_decile",
+              "displayName": "IMD decile"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lsoa_profile"
+                    }
+                  },
+                  "Property": "pop_65_plus"
+                }
+              },
+              "queryRef": "fact_lsoa_profile.pop_65_plus",
+              "nativeQueryRef": "pop_65_plus",
+              "displayName": "Residents 65+"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_lsoa_profile"
+                  }
+                },
+                "Property": "opvi_score"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Priority neighbourhoods (highest vulnerability first)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#003B5C'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

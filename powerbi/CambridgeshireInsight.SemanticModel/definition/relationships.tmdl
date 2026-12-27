@@ -1,0 +1,11 @@
+relationship 910fdf9c-722b-5f79-ac46-2258f7661c3c
+	fromColumn: dim_lsoa.lad_code
+	toColumn: dim_district.lad_code
+
+relationship eb4b4dbf-a7d8-5055-9b95-3574349b2104
+	fromColumn: fact_lsoa_profile.lsoa_code
+	toColumn: dim_lsoa.lsoa_code
+
+relationship 31e5cb52-36c4-517a-a8d8-c1b62374f519
+	fromColumn: fact_benchmark.indicator_id
+	toColumn: dim_indicator.indicator_id

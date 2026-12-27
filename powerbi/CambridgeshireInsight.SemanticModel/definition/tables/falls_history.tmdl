@@ -1,0 +1,53 @@
+table falls_history
+	lineageTag: 3b59373b-59d5-5ca3-bca9-d9f542c4e0d6
+
+	measure 'Falls Admissions' = SUM ( falls_history[falls_admissions] )
+		formatString: #,0
+		lineageTag: 0d03d71a-18ba-5b72-b90e-eaf5f397990d
+
+	column period
+		dataType: string
+		lineageTag: 591e62d5-4caa-5e39-837f-2e7298735256
+		summarizeBy: none
+		sourceColumn: period
+
+		annotation SummarizationSetBy = Automatic
+
+	column type
+		dataType: string
+		lineageTag: 53457cc5-f886-5bbe-8cf0-2fc6f9fa4a13
+		summarizeBy: none
+		sourceColumn: type
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_65_plus
+		dataType: double
+		formatString: 0.0
+		lineageTag: a2256222-5729-565b-be55-522d8386708c
+		summarizeBy: sum
+		sourceColumn: population_65_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column falls_admissions
+		dataType: double
+		formatString: 0.0
+		lineageTag: 39c722db-fcb1-57a0-9e99-a05e40b9e96e
+		summarizeBy: sum
+		sourceColumn: falls_admissions
+
+		annotation SummarizationSetBy = Automatic
+
+	partition falls_history = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "outputs\tables\falls_demand_projection.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed0 = Table.TransformColumnTypes(Promoted, {{"period", type text}, {"type", type text}, {"population_65_plus", type number}, {"falls_admissions", type number}}, "en-GB"),
+				    Typed = Table.SelectRows(Typed0, each [type] = "Actual (OHID)")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

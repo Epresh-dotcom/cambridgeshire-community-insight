@@ -1,0 +1,31 @@
+table dim_district
+	lineageTag: 9e8d545c-4514-5acb-a6d6-f2d8509da4dd
+
+	column lad_code
+		dataType: string
+		lineageTag: cf30cd1f-003f-591c-8fed-d72d039b5b8e
+		summarizeBy: none
+		sourceColumn: lad_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column lad_name
+		dataType: string
+		lineageTag: a6e93771-f958-57d4-8407-8d2c9ec53940
+		summarizeBy: none
+		sourceColumn: lad_name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_district = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "data\processed\powerbi\dim_district.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed0 = Table.TransformColumnTypes(Promoted, {{"lad_code", type text}, {"lad_name", type text}}, "en-GB"),
+				    Typed = Table.SelectRows(Typed0, each [lad_code] <> "E10000003")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

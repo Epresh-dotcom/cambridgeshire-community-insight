@@ -1,0 +1,48 @@
+table dim_indicator
+	lineageTag: 12358fd0-4d7f-55f8-a5de-d3988b5a3941
+
+	column indicator_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 00c3dc69-ea22-5e4e-91b3-c1a3983eee61
+		summarizeBy: none
+		sourceColumn: indicator_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column indicator_short
+		dataType: string
+		lineageTag: 9923022c-51c3-517b-88f8-13a57365abaa
+		summarizeBy: none
+		sourceColumn: indicator_short
+
+		annotation SummarizationSetBy = Automatic
+
+	column indicator_name
+		dataType: string
+		lineageTag: 0a951b4f-613d-552a-8ea3-ec7922178b14
+		summarizeBy: none
+		sourceColumn: indicator_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column polarity
+		dataType: int64
+		formatString: 0
+		lineageTag: 3d2ed94e-c7bd-5929-9b6f-bfa75d931b1a
+		summarizeBy: none
+		sourceColumn: polarity
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_indicator = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "data\processed\powerbi\dim_indicator.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"indicator_id", Int64.Type}, {"indicator_short", type text}, {"indicator_name", type text}, {"polarity", Int64.Type}}, "en-GB")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

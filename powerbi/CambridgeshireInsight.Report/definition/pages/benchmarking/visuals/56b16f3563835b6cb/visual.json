@@ -1,0 +1,184 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "56b16f3563835b6cb",
+  "position": {
+    "x": 540,
+    "y": 395,
+    "z": 4000,
+    "height": 310,
+    "width": 720,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_indicator"
+                    }
+                  },
+                  "Property": "indicator_short"
+                }
+              },
+              "queryRef": "dim_indicator.indicator_short",
+              "nativeQueryRef": "indicator_short",
+              "displayName": "Indicator"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_benchmark"
+                    }
+                  },
+                  "Property": "Latest Period Label"
+                }
+              },
+              "queryRef": "fact_benchmark.Latest Period Label",
+              "nativeQueryRef": "Latest Period Label",
+              "displayName": "Period"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_benchmark"
+                    }
+                  },
+                  "Property": "Cambs Latest Value"
+                }
+              },
+              "queryRef": "fact_benchmark.Cambs Latest Value",
+              "nativeQueryRef": "Cambs Latest Value",
+              "displayName": "Cambs"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_benchmark"
+                    }
+                  },
+                  "Property": "England Latest Value"
+                }
+              },
+              "queryRef": "fact_benchmark.England Latest Value",
+              "nativeQueryRef": "England Latest Value",
+              "displayName": "England"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_benchmark"
+                    }
+                  },
+                  "Property": "Peer Median Latest"
+                }
+              },
+              "queryRef": "fact_benchmark.Peer Median Latest",
+              "nativeQueryRef": "Peer Median Latest",
+              "displayName": "Peer median"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_benchmark"
+                    }
+                  },
+                  "Property": "Rank in Peer Group"
+                }
+              },
+              "queryRef": "fact_benchmark.Rank in Peer Group",
+              "nativeQueryRef": "Rank in Peer Group",
+              "displayName": "Peer rank"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_benchmark"
+                    }
+                  },
+                  "Property": "Cambs vs England"
+                }
+              },
+              "queryRef": "fact_benchmark.Cambs vs England",
+              "nativeQueryRef": "Cambs vs England",
+              "displayName": "vs England"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'All indicators: latest position (significance from 95% confidence intervals)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#003B5C'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

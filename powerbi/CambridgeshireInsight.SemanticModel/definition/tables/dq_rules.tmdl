@@ -1,0 +1,81 @@
+table dq_rules
+	lineageTag: 4b97a4b4-937f-5ef7-9ef6-a6e386905ff7
+
+	measure 'Rule % Passing' = AVERAGE ( dq_rules[pct_passing] )
+		formatString: 0.0
+		lineageTag: 9d06056e-c27d-53a3-a0b0-c46daee38207
+
+	measure 'Records Checked' = MAX ( dq_rules[records_checked] )
+		formatString: #,0
+		lineageTag: 10199d76-f28f-544c-a684-0cd72f6b9b11
+
+	column dimension
+		dataType: string
+		lineageTag: 0a23e1d7-0fac-567e-aba0-f3d45d7abe14
+		summarizeBy: none
+		sourceColumn: dimension
+
+		annotation SummarizationSetBy = Automatic
+
+	column field
+		dataType: string
+		lineageTag: 5ee6ae6e-8b69-50e0-b686-9f7cfdbcb0cb
+		summarizeBy: none
+		sourceColumn: field
+
+		annotation SummarizationSetBy = Automatic
+
+	column rule
+		dataType: string
+		lineageTag: d20349d6-ca80-547d-89da-2b6533958ebe
+		summarizeBy: none
+		sourceColumn: rule
+
+		annotation SummarizationSetBy = Automatic
+
+	column records_failing
+		dataType: int64
+		formatString: 0
+		lineageTag: f27ac271-c526-5b63-8ef8-4d5b458f887d
+		summarizeBy: none
+		sourceColumn: records_failing
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_passing
+		dataType: double
+		formatString: 0.0
+		lineageTag: 7e1b140a-860b-5f4b-84b4-ad929e14fe01
+		summarizeBy: none
+		sourceColumn: pct_passing
+
+		annotation SummarizationSetBy = Automatic
+
+	column rag
+		dataType: string
+		lineageTag: 77dc670f-7dce-54d9-ad21-9d0034b06dac
+		summarizeBy: none
+		sourceColumn: rag
+
+		annotation SummarizationSetBy = Automatic
+
+	column records_checked
+		dataType: int64
+		formatString: 0
+		lineageTag: acd9f1dd-5d8a-5304-a8b4-75c9506344cb
+		summarizeBy: none
+		sourceColumn: records_checked
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dq_rules = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "outputs\dq_lob_scorecard.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"dimension", type text}, {"field", type text}, {"rule", type text}, {"records_failing", Int64.Type}, {"pct_passing", type number}, {"rag", type text}, {"records_checked", Int64.Type}}, "en-GB")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
